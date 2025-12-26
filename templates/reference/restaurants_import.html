@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}Импорт ресторанов{% endblock %}
+
+{% block content %}
+<h2>Импорт справочника ресторанов из Excel</h2>
+
+<p><strong>Формат файла:</strong></p>
+<ul>
+    <li>Столбец A: Наименование ресторана</li>
+    <li>Столбец B: Почта</li>
+    <li>Столбец C: Телефон</li>
+    <li>Столбец D: Дивизион</li>
+    <li>Столбец E: Инженер ТХ</li>
+    <li>Столбец F: Почта инженера</li>
+    <li>Столбец G: Телефон инженера</li>
+    <li>Первая строка — данные (без заголовков)</li>
+</ul>
+
+<form method="POST" enctype="multipart/form-data">
+    <div style="margin: 15px 0;">
+        <label><strong>Выберите файл (.xlsx или .xls):</strong></label><br>
+        <input type="file" name="file" accept=".xlsx,.xls" required style="margin: 10px 0;">
+    </div>
+    <button type="submit" class="btn">Загрузить и обновить справочник</button>
+    <a href="{{ url_for('restaurants_ref') }}" class="btn" style="background: #7f8c8d;">Отмена</a>
+</form>
+{% endblock %}

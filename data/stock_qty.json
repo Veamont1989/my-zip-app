@@ -1,0 +1,2594 @@
+{
+    "1083245": {
+        "incoming_new": 130,
+        "incoming_used": 0,
+        "consumption_new": 152,
+        "consumption_used": 0,
+        "stock_new": -22,
+        "stock_used": 0
+    },
+    "1052174": {
+        "incoming_new": 115,
+        "incoming_used": 0,
+        "consumption_new": 81,
+        "consumption_used": 0,
+        "stock_new": 34,
+        "stock_used": 0
+    },
+    "1084755": {
+        "incoming_new": 110,
+        "incoming_used": 0,
+        "consumption_new": 45,
+        "consumption_used": 0,
+        "stock_new": 65,
+        "stock_used": 0
+    },
+    "1127646": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "1223825": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 5,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 0
+    },
+    "RAM295853": {
+        "incoming_new": 15,
+        "incoming_used": 0,
+        "consumption_new": 3,
+        "consumption_used": 0,
+        "stock_new": 12,
+        "stock_used": 0
+    },
+    "RAM295820": {
+        "incoming_new": 24,
+        "incoming_used": 0,
+        "consumption_new": 6,
+        "consumption_used": 0,
+        "stock_new": 18,
+        "stock_used": 0
+    },
+    "85-144-25S": {
+        "incoming_new": 15,
+        "incoming_used": 3,
+        "consumption_new": 5,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 3
+    },
+    "526-021S": {
+        "incoming_new": 5,
+        "incoming_used": 2,
+        "consumption_new": 5,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 2
+    },
+    "526-627S": {
+        "incoming_new": 55,
+        "incoming_used": 3,
+        "consumption_new": 29,
+        "consumption_used": 0,
+        "stock_new": 26,
+        "stock_used": 3
+    },
+    "510-217S": {
+        "incoming_new": 71,
+        "incoming_used": 2,
+        "consumption_new": 27,
+        "consumption_used": 1,
+        "stock_new": 44,
+        "stock_used": 1
+    },
+    "510-215S": {
+        "incoming_new": 126,
+        "incoming_used": 1,
+        "consumption_new": 112,
+        "consumption_used": 1,
+        "stock_new": 14,
+        "stock_used": 0
+    },
+    "59004111": {
+        "incoming_new": 105,
+        "incoming_used": 4,
+        "consumption_new": 95,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 4
+    },
+    "59004013": {
+        "incoming_new": 185,
+        "incoming_used": 6,
+        "consumption_new": 62,
+        "consumption_used": 0,
+        "stock_new": 123,
+        "stock_used": 6
+    },
+    "59114167": {
+        "incoming_new": 118,
+        "incoming_used": 4,
+        "consumption_new": 118,
+        "consumption_used": 3,
+        "stock_new": 0,
+        "stock_used": 1
+    },
+    "931433": {
+        "incoming_new": 25,
+        "incoming_used": 0,
+        "consumption_new": 6,
+        "consumption_used": 0,
+        "stock_new": 19,
+        "stock_used": 0
+    },
+    "810822": {
+        "incoming_new": 25,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 23,
+        "stock_used": 0
+    },
+    "810808": {
+        "incoming_new": 27,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 25,
+        "stock_used": 0
+    },
+    "810878": {
+        "incoming_new": 25,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 23,
+        "stock_used": 0
+    },
+    "6025243": {
+        "incoming_new": 25,
+        "incoming_used": 0,
+        "consumption_new": 5,
+        "consumption_used": 0,
+        "stock_new": 20,
+        "stock_used": 0
+    },
+    "8261270": {
+        "incoming_new": 30,
+        "incoming_used": 0,
+        "consumption_new": 6,
+        "consumption_used": 0,
+        "stock_new": 24,
+        "stock_used": 0
+    },
+    "8262193": {
+        "incoming_new": 35,
+        "incoming_used": 0,
+        "consumption_new": 21,
+        "consumption_used": 0,
+        "stock_new": 14,
+        "stock_used": 0
+    },
+    "8262212": {
+        "incoming_new": 35,
+        "incoming_used": 0,
+        "consumption_new": 7,
+        "consumption_used": 0,
+        "stock_new": 28,
+        "stock_used": 0
+    },
+    "1082156": {
+        "incoming_new": 30,
+        "incoming_used": 0,
+        "consumption_new": 20,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "1085721": {
+        "incoming_new": 46,
+        "incoming_used": 0,
+        "consumption_new": 31,
+        "consumption_used": 0,
+        "stock_new": 15,
+        "stock_used": 0
+    },
+    "8074962": {
+        "incoming_new": 39,
+        "incoming_used": 0,
+        "consumption_new": 37,
+        "consumption_used": 0,
+        "stock_new": 2,
+        "stock_used": 0
+    },
+    "8263107": {
+        "incoming_new": 43,
+        "incoming_used": 12,
+        "consumption_new": 43,
+        "consumption_used": 4,
+        "stock_new": 0,
+        "stock_used": 8
+    },
+    "1082805": {
+        "incoming_new": 41,
+        "incoming_used": 1,
+        "consumption_new": 24,
+        "consumption_used": 0,
+        "stock_new": 17,
+        "stock_used": 1
+    },
+    "8263301": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 20,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 0
+    },
+    "1080639": {
+        "incoming_new": 15,
+        "incoming_used": 0,
+        "consumption_new": 14,
+        "consumption_used": 1,
+        "stock_new": 1,
+        "stock_used": -1
+    },
+    "59174525": {
+        "incoming_new": 70,
+        "incoming_used": 3,
+        "consumption_new": 37,
+        "consumption_used": 1,
+        "stock_new": 33,
+        "stock_used": 2
+    },
+    "59114168": {
+        "incoming_new": 62,
+        "incoming_used": 0,
+        "consumption_new": 31,
+        "consumption_used": 0,
+        "stock_new": 31,
+        "stock_used": 0
+    },
+    "59154460": {
+        "incoming_new": 56,
+        "incoming_used": 0,
+        "consumption_new": 12,
+        "consumption_used": 0,
+        "stock_new": 44,
+        "stock_used": 0
+    },
+    "14119064": {
+        "incoming_new": 32,
+        "incoming_used": 1,
+        "consumption_new": 32,
+        "consumption_used": 1,
+        "stock_new": 0,
+        "stock_used": 0
+    },
+    "20181801": {
+        "incoming_new": 37,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 37,
+        "stock_used": 0
+    },
+    "59114175": {
+        "incoming_new": 80,
+        "incoming_used": 0,
+        "consumption_new": 78,
+        "consumption_used": 0,
+        "stock_new": 2,
+        "stock_used": 0
+    },
+    "14159092": {
+        "incoming_new": 49,
+        "incoming_used": 0,
+        "consumption_new": 24,
+        "consumption_used": 0,
+        "stock_new": 25,
+        "stock_used": 0
+    },
+    "14119059": {
+        "incoming_new": 8,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 8,
+        "stock_used": 0
+    },
+    "59174529": {
+        "incoming_new": 62,
+        "incoming_used": 4,
+        "consumption_new": 19,
+        "consumption_used": 0,
+        "stock_new": 43,
+        "stock_used": 4
+    },
+    "59114146": {
+        "incoming_new": 55,
+        "incoming_used": 4,
+        "consumption_new": 43,
+        "consumption_used": 1,
+        "stock_new": 12,
+        "stock_used": 3
+    },
+    "14179128": {
+        "incoming_new": 99,
+        "incoming_used": 0,
+        "consumption_new": 8,
+        "consumption_used": 0,
+        "stock_new": 91,
+        "stock_used": 0
+    },
+    "14179118": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 18,
+        "stock_used": 0
+    },
+    "14179122": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 1,
+        "consumption_used": 0,
+        "stock_new": 19,
+        "stock_used": 0
+    },
+    "150197": {
+        "incoming_new": 20,
+        "incoming_used": 4,
+        "consumption_new": 7,
+        "consumption_used": 0,
+        "stock_new": 13,
+        "stock_used": 4
+    },
+    "12133901": {
+        "incoming_new": 30,
+        "incoming_used": 0,
+        "consumption_new": 1,
+        "consumption_used": 0,
+        "stock_new": 29,
+        "stock_used": 0
+    },
+    "59004095": {
+        "incoming_new": 30,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 30,
+        "stock_used": 0
+    },
+    "59124202": {
+        "incoming_new": 50,
+        "incoming_used": 0,
+        "consumption_new": 15,
+        "consumption_used": 0,
+        "stock_new": 35,
+        "stock_used": 0
+    },
+    "2083582": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 5,
+        "consumption_used": 0,
+        "stock_new": 15,
+        "stock_used": 0
+    },
+    "2083557": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 15,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "1563492": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "2083567": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "2083566": {
+        "incoming_new": 15,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 15,
+        "stock_used": 0
+    },
+    "2071645": {
+        "incoming_new": 55,
+        "incoming_used": 0,
+        "consumption_new": 8,
+        "consumption_used": 0,
+        "stock_new": 47,
+        "stock_used": 0
+    },
+    "2083651": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 1,
+        "consumption_used": 0,
+        "stock_new": 9,
+        "stock_used": 0
+    },
+    "19000746/2083636": {
+        "incoming_new": 20,
+        "incoming_used": 20,
+        "consumption_new": 20,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 20
+    },
+    "2083590": {
+        "incoming_new": 37,
+        "incoming_used": 0,
+        "consumption_new": 4,
+        "consumption_used": 0,
+        "stock_new": 33,
+        "stock_used": 0
+    },
+    "2083565": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 20,
+        "stock_used": 0
+    },
+    "2084625": {
+        "incoming_new": 20,
+        "incoming_used": 20,
+        "consumption_new": 20,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 20
+    },
+    "2118305": {
+        "incoming_new": 17,
+        "incoming_used": 0,
+        "consumption_new": 3,
+        "consumption_used": 0,
+        "stock_new": 14,
+        "stock_used": 0
+    },
+    "1570577": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 20,
+        "stock_used": 0
+    },
+    "2133769": {
+        "incoming_new": 35,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 35,
+        "stock_used": 0
+    },
+    "NC25919": {
+        "incoming_new": 90,
+        "incoming_used": 1,
+        "consumption_new": 73,
+        "consumption_used": 0,
+        "stock_new": 17,
+        "stock_used": 1
+    },
+    "NC23159": {
+        "incoming_new": 95,
+        "incoming_used": 0,
+        "consumption_new": 66,
+        "consumption_used": 10,
+        "stock_new": 29,
+        "stock_used": -10
+    },
+    "NC17932": {
+        "incoming_new": 115,
+        "incoming_used": 4,
+        "consumption_new": 90,
+        "consumption_used": 10,
+        "stock_new": 25,
+        "stock_used": -6
+    },
+    "NC18447": {
+        "incoming_new": 108,
+        "incoming_used": 0,
+        "consumption_new": 61,
+        "consumption_used": 0,
+        "stock_new": 47,
+        "stock_used": 0
+    },
+    "NC20786": {
+        "incoming_new": 55,
+        "incoming_used": 0,
+        "consumption_new": 46,
+        "consumption_used": 0,
+        "stock_new": 9,
+        "stock_used": 0
+    },
+    "NC20936": {
+        "incoming_new": 57,
+        "incoming_used": 0,
+        "consumption_new": 30,
+        "consumption_used": 0,
+        "stock_new": 27,
+        "stock_used": 0
+    },
+    "NC6027": {
+        "incoming_new": 21,
+        "incoming_used": 0,
+        "consumption_new": 19,
+        "consumption_used": 0,
+        "stock_new": 2,
+        "stock_used": 0
+    },
+    "NC10291": {
+        "incoming_new": 30,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 28,
+        "stock_used": 0
+    },
+    "NC18998": {
+        "incoming_new": 10,
+        "incoming_used": 3,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 3
+    },
+    "175480": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 3,
+        "stock_used": 0
+    },
+    "NC19970": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "NC10627": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 3,
+        "consumption_used": 0,
+        "stock_new": 17,
+        "stock_used": 0
+    },
+    "NC15617": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 5,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "NC17409": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 3,
+        "consumption_used": 0,
+        "stock_new": 7,
+        "stock_used": 0
+    },
+    "175485": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "NC17899": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 3,
+        "consumption_used": 0,
+        "stock_new": 17,
+        "stock_used": 0
+    },
+    "NC18861": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 14,
+        "consumption_used": 0,
+        "stock_new": 6,
+        "stock_used": 0
+    },
+    "NC22297": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 11,
+        "consumption_used": 0,
+        "stock_new": 9,
+        "stock_used": 0
+    },
+    "NC22348": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 1,
+        "consumption_used": 0,
+        "stock_new": 9,
+        "stock_used": 0
+    },
+    "600214K": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 7,
+        "consumption_used": 0,
+        "stock_new": 13,
+        "stock_used": 0
+    },
+    "27431-20860": {
+        "incoming_new": 25,
+        "incoming_used": 0,
+        "consumption_new": 15,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "NC20888": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "NC35900": {
+        "incoming_new": 22,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 20,
+        "stock_used": 0
+    },
+    "7000739": {
+        "incoming_new": 40,
+        "incoming_used": 10,
+        "consumption_new": 13,
+        "consumption_used": 0,
+        "stock_new": 27,
+        "stock_used": 10
+    },
+    "7001310": {
+        "incoming_new": 50,
+        "incoming_used": 0,
+        "consumption_new": 12,
+        "consumption_used": 0,
+        "stock_new": 38,
+        "stock_used": 0
+    },
+    "7002108": {
+        "incoming_new": 81,
+        "incoming_used": 0,
+        "consumption_new": 6,
+        "consumption_used": 0,
+        "stock_new": 75,
+        "stock_used": 0
+    },
+    "7000207": {
+        "incoming_new": 80,
+        "incoming_used": 0,
+        "consumption_new": 49,
+        "consumption_used": 0,
+        "stock_new": 31,
+        "stock_used": 0
+    },
+    "7001339": {
+        "incoming_new": 44,
+        "incoming_used": 2,
+        "consumption_new": 6,
+        "consumption_used": 0,
+        "stock_new": 38,
+        "stock_used": 2
+    },
+    "7001311": {
+        "incoming_new": 39,
+        "incoming_used": 0,
+        "consumption_new": 4,
+        "consumption_used": 0,
+        "stock_new": 35,
+        "stock_used": 0
+    },
+    "33-2920-5000": {
+        "incoming_new": 285,
+        "incoming_used": 0,
+        "consumption_new": 61,
+        "consumption_used": 0,
+        "stock_new": 224,
+        "stock_used": 0
+    },
+    "33-2629-4000": {
+        "incoming_new": 116,
+        "incoming_used": 0,
+        "consumption_new": 10,
+        "consumption_used": 0,
+        "stock_new": 106,
+        "stock_used": 0
+    },
+    "33.2989.2000": {
+        "incoming_new": 65,
+        "incoming_used": 0,
+        "consumption_new": 1,
+        "consumption_used": 0,
+        "stock_new": 64,
+        "stock_used": 0
+    },
+    "33-2989-2000": {
+        "incoming_new": 287,
+        "incoming_used": 0,
+        "consumption_new": 63,
+        "consumption_used": 0,
+        "stock_new": 224,
+        "stock_used": 0
+    },
+    "33-2895-6000": {
+        "incoming_new": 76,
+        "incoming_used": 0,
+        "consumption_new": 5,
+        "consumption_used": 0,
+        "stock_new": 71,
+        "stock_used": 0
+    },
+    "33-1291-0000": {
+        "incoming_new": 158,
+        "incoming_used": 0,
+        "consumption_new": 21,
+        "consumption_used": 0,
+        "stock_new": 137,
+        "stock_used": 0
+    },
+    "33-4070-4000": {
+        "incoming_new": 164,
+        "incoming_used": 0,
+        "consumption_new": 69,
+        "consumption_used": 0,
+        "stock_new": 95,
+        "stock_used": 0
+    },
+    "33-2919-8000": {
+        "incoming_new": 466,
+        "incoming_used": 0,
+        "consumption_new": 201,
+        "consumption_used": 0,
+        "stock_new": 265,
+        "stock_used": 0
+    },
+    "33-4118-7000": {
+        "incoming_new": 201,
+        "incoming_used": 0,
+        "consumption_new": 133,
+        "consumption_used": 0,
+        "stock_new": 68,
+        "stock_used": 0
+    },
+    "33-2593-6000": {
+        "incoming_new": 249,
+        "incoming_used": 0,
+        "consumption_new": 19,
+        "consumption_used": 0,
+        "stock_new": 230,
+        "stock_used": 0
+    },
+    "33-2887-1200": {
+        "incoming_new": 215,
+        "incoming_used": 0,
+        "consumption_new": 62,
+        "consumption_used": 0,
+        "stock_new": 153,
+        "stock_used": 0
+    },
+    "33-2593-7000": {
+        "incoming_new": 349,
+        "incoming_used": 0,
+        "consumption_new": 47,
+        "consumption_used": 0,
+        "stock_new": 302,
+        "stock_used": 0
+    },
+    "33-4118-6000": {
+        "incoming_new": 469,
+        "incoming_used": 0,
+        "consumption_new": 134,
+        "consumption_used": 0,
+        "stock_new": 335,
+        "stock_used": 0
+    },
+    "33-2925-8000": {
+        "incoming_new": 55,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 55,
+        "stock_used": 0
+    },
+    "33-7007-1412": {
+        "incoming_new": 171,
+        "incoming_used": 0,
+        "consumption_new": 61,
+        "consumption_used": 0,
+        "stock_new": 110,
+        "stock_used": 0
+    },
+    "33-2673-0000": {
+        "incoming_new": 148,
+        "incoming_used": 0,
+        "consumption_new": 16,
+        "consumption_used": 0,
+        "stock_new": 132,
+        "stock_used": 0
+    },
+    "33-4081-4200": {
+        "incoming_new": 188,
+        "incoming_used": 0,
+        "consumption_new": 36,
+        "consumption_used": 0,
+        "stock_new": 152,
+        "stock_used": 0
+    },
+    "33-2919-9100": {
+        "incoming_new": 220,
+        "incoming_used": 0,
+        "consumption_new": 62,
+        "consumption_used": 0,
+        "stock_new": 158,
+        "stock_used": 0
+    },
+    "33-2277-6099": {
+        "incoming_new": 131,
+        "incoming_used": 0,
+        "consumption_new": 9,
+        "consumption_used": 0,
+        "stock_new": 122,
+        "stock_used": 0
+    },
+    "33-4109-2000": {
+        "incoming_new": 200,
+        "incoming_used": 0,
+        "consumption_new": 77,
+        "consumption_used": 0,
+        "stock_new": 123,
+        "stock_used": 0
+    },
+    "33-2624-6000": {
+        "incoming_new": 48,
+        "incoming_used": 0,
+        "consumption_new": 10,
+        "consumption_used": 0,
+        "stock_new": 38,
+        "stock_used": 0
+    },
+    "33-2646-9100": {
+        "incoming_new": 407,
+        "incoming_used": 0,
+        "consumption_new": 112,
+        "consumption_used": 0,
+        "stock_new": 295,
+        "stock_used": 0
+    },
+    "33-2633-7000": {
+        "incoming_new": 110,
+        "incoming_used": 0,
+        "consumption_new": 8,
+        "consumption_used": 0,
+        "stock_new": 102,
+        "stock_used": 0
+    },
+    "33-2633-9000": {
+        "incoming_new": 60,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 60,
+        "stock_used": 0
+    },
+    "33-4025-0199": {
+        "incoming_new": 33,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 33,
+        "stock_used": 0
+    },
+    "33-2628-1199": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 4,
+        "consumption_used": 0,
+        "stock_new": 1,
+        "stock_used": 0
+    },
+    "33-2587-3000": {
+        "incoming_new": 39,
+        "incoming_used": 0,
+        "consumption_new": 13,
+        "consumption_used": 0,
+        "stock_new": 26,
+        "stock_used": 0
+    },
+    "33-2021-5000": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 5,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 0
+    },
+    "33-2263-8100": {
+        "incoming_new": 48,
+        "incoming_used": 0,
+        "consumption_new": 4,
+        "consumption_used": 0,
+        "stock_new": 44,
+        "stock_used": 0
+    },
+    "33-1445-7000": {
+        "incoming_new": 51,
+        "incoming_used": 0,
+        "consumption_new": 5,
+        "consumption_used": 0,
+        "stock_new": 46,
+        "stock_used": 0
+    },
+    "33-2628-3199": {
+        "incoming_new": 39,
+        "incoming_used": 0,
+        "consumption_new": 9,
+        "consumption_used": 0,
+        "stock_new": 30,
+        "stock_used": 0
+    },
+    "33-4028-3000": {
+        "incoming_new": 28,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 26,
+        "stock_used": 0
+    },
+    "33-2260-3000": {
+        "incoming_new": 39,
+        "incoming_used": 0,
+        "consumption_new": 4,
+        "consumption_used": 0,
+        "stock_new": 35,
+        "stock_used": 0
+    },
+    "33-2274-7000": {
+        "incoming_new": 92,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 90,
+        "stock_used": 0
+    },
+    "33-2273-8000": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "33-2274-2000": {
+        "incoming_new": 100,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 100,
+        "stock_used": 0
+    },
+    "33-2274-0000": {
+        "incoming_new": 306,
+        "incoming_used": 0,
+        "consumption_new": 19,
+        "consumption_used": 0,
+        "stock_new": 287,
+        "stock_used": 0
+    },
+    "33-2274-1000": {
+        "incoming_new": 40,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 40,
+        "stock_used": 0
+    },
+    "33-4069-4000": {
+        "incoming_new": 59,
+        "incoming_used": 0,
+        "consumption_new": 7,
+        "consumption_used": 0,
+        "stock_new": 52,
+        "stock_used": 0
+    },
+    "33-2694-0200": {
+        "incoming_new": 100,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 98,
+        "stock_used": 0
+    },
+    "33-2694-0100": {
+        "incoming_new": 80,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 78,
+        "stock_used": 0
+    },
+    "33-4081-4000": {
+        "incoming_new": 80,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 78,
+        "stock_used": 0
+    },
+    "33-2694-1000": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 20,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 0
+    },
+    "33-2641-5000": {
+        "incoming_new": 125,
+        "incoming_used": 0,
+        "consumption_new": 10,
+        "consumption_used": 0,
+        "stock_new": 115,
+        "stock_used": 0
+    },
+    "33-4004-2000": {
+        "incoming_new": 239,
+        "incoming_used": 0,
+        "consumption_new": 63,
+        "consumption_used": 0,
+        "stock_new": 176,
+        "stock_used": 0
+    },
+    "33-2275-0000": {
+        "incoming_new": 98,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 96,
+        "stock_used": 0
+    },
+    "33-2276-6099": {
+        "incoming_new": 94,
+        "incoming_used": 0,
+        "consumption_new": 83,
+        "consumption_used": 0,
+        "stock_new": 11,
+        "stock_used": 0
+    },
+    "33-2688-7000": {
+        "incoming_new": 114,
+        "incoming_used": 0,
+        "consumption_new": 5,
+        "consumption_used": 0,
+        "stock_new": 109,
+        "stock_used": 0
+    },
+    "33-2820-5199": {
+        "incoming_new": 50,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 50,
+        "stock_used": 0
+    },
+    "33-2298-6000": {
+        "incoming_new": 100,
+        "incoming_used": 0,
+        "consumption_new": 9,
+        "consumption_used": 0,
+        "stock_new": 91,
+        "stock_used": 0
+    },
+    "33-2646-6000": {
+        "incoming_new": 70,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 70,
+        "stock_used": 0
+    },
+    "33-7007-4486": {
+        "incoming_new": 30,
+        "incoming_used": 0,
+        "consumption_new": 20,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "471440": {
+        "incoming_new": 50,
+        "incoming_used": 0,
+        "consumption_new": 50,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 0
+    },
+    "33-7006-0893": {
+        "incoming_new": 235,
+        "incoming_used": 0,
+        "consumption_new": 17,
+        "consumption_used": 0,
+        "stock_new": 218,
+        "stock_used": 0
+    },
+    "33-1290-8000": {
+        "incoming_new": 150,
+        "incoming_used": 0,
+        "consumption_new": 10,
+        "consumption_used": 0,
+        "stock_new": 140,
+        "stock_used": 0
+    },
+    "33-2908-2000": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 8,
+        "consumption_used": 0,
+        "stock_new": 2,
+        "stock_used": 0
+    },
+    "33-2592-8000": {
+        "incoming_new": 135,
+        "incoming_used": 0,
+        "consumption_new": 10,
+        "consumption_used": 0,
+        "stock_new": 125,
+        "stock_used": 0
+    },
+    "33-2433-0000": {
+        "incoming_new": 54,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 52,
+        "stock_used": 0
+    },
+    "33-2253-2000": {
+        "incoming_new": 99,
+        "incoming_used": 0,
+        "consumption_new": 18,
+        "consumption_used": 0,
+        "stock_new": 81,
+        "stock_used": 0
+    },
+    "33-2351-2000": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 20,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 0
+    },
+    "33-2928-1100": {
+        "incoming_new": 21,
+        "incoming_used": 0,
+        "consumption_new": 21,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 0
+    },
+    "33-4073-5000": {
+        "incoming_new": 100,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 100,
+        "stock_used": 0
+    },
+    "33-2408-5000": {
+        "incoming_new": 36,
+        "incoming_used": 0,
+        "consumption_new": 3,
+        "consumption_used": 0,
+        "stock_new": 33,
+        "stock_used": 0
+    },
+    "33-4017-7000": {
+        "incoming_new": 280,
+        "incoming_used": 0,
+        "consumption_new": 37,
+        "consumption_used": 0,
+        "stock_new": 243,
+        "stock_used": 0
+    },
+    "33-4035-8000": {
+        "incoming_new": 69,
+        "incoming_used": 0,
+        "consumption_new": 11,
+        "consumption_used": 0,
+        "stock_new": 58,
+        "stock_used": 0
+    },
+    "33-4132-0000": {
+        "incoming_new": 21,
+        "incoming_used": 0,
+        "consumption_new": 16,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "33-2649-7000": {
+        "incoming_new": 48,
+        "incoming_used": 0,
+        "consumption_new": 1,
+        "consumption_used": 0,
+        "stock_new": 47,
+        "stock_used": 0
+    },
+    "33-2275-3000": {
+        "incoming_new": 280,
+        "incoming_used": 0,
+        "consumption_new": 20,
+        "consumption_used": 0,
+        "stock_new": 260,
+        "stock_used": 0
+    },
+    "27403": {
+        "incoming_new": 85,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 85,
+        "stock_used": 0
+    },
+    "33-2272-1000": {
+        "incoming_new": 26,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 26,
+        "stock_used": 0
+    },
+    "33-2889-1000": {
+        "incoming_new": 50,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 50,
+        "stock_used": 0
+    },
+    "IC102-006742": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC102061300": {
+        "incoming_new": 1,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 1,
+        "stock_used": 0
+    },
+    "IC102061730": {
+        "incoming_new": 1,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 1,
+        "stock_used": 0
+    },
+    "IC102094350": {
+        "incoming_new": 1,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 1,
+        "stock_used": 0
+    },
+    "IC102097350": {
+        "incoming_new": 1,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 1,
+        "stock_used": 0
+    },
+    "IC102-014989": {
+        "incoming_new": 30,
+        "incoming_used": 0,
+        "consumption_new": 15,
+        "consumption_used": 0,
+        "stock_new": 15,
+        "stock_used": 0
+    },
+    "IC102152560": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC102159350": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC102159870": {
+        "incoming_new": 15,
+        "incoming_used": 0,
+        "consumption_new": 4,
+        "consumption_used": 0,
+        "stock_new": 11,
+        "stock_used": 0
+    },
+    "IC107166100": {
+        "incoming_new": 2,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 2,
+        "stock_used": 0
+    },
+    "IC107166123": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC112000330": {
+        "incoming_new": 1,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 1,
+        "stock_used": 0
+    },
+    "IC118-013381": {
+        "incoming_new": 15,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 13,
+        "stock_used": 0
+    },
+    "IC118098200": {
+        "incoming_new": 15,
+        "incoming_used": 0,
+        "consumption_new": 9,
+        "consumption_used": 0,
+        "stock_new": 6,
+        "stock_used": 0
+    },
+    "IC118103060": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 5,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 0
+    },
+    "IC118134024": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 1,
+        "consumption_used": 0,
+        "stock_new": 4,
+        "stock_used": 0
+    },
+    "IC118170590": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC118170800": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC129-018951": {
+        "incoming_new": 30,
+        "incoming_used": 0,
+        "consumption_new": 5,
+        "consumption_used": 0,
+        "stock_new": 25,
+        "stock_used": 0
+    },
+    "IC129-018947": {
+        "incoming_new": 30,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 30,
+        "stock_used": 0
+    },
+    "IC129-018954": {
+        "incoming_new": 15,
+        "incoming_used": 0,
+        "consumption_new": 14,
+        "consumption_used": 1,
+        "stock_new": 1,
+        "stock_used": -1
+    },
+    "IC129-019575": {
+        "incoming_new": 15,
+        "incoming_used": 0,
+        "consumption_new": 6,
+        "consumption_used": 0,
+        "stock_new": 9,
+        "stock_used": 0
+    },
+    "IC129-017172": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC129-017173": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC141116510": {
+        "incoming_new": 50,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 50,
+        "stock_used": 0
+    },
+    "IC142-014493": {
+        "incoming_new": 15,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 13,
+        "stock_used": 0
+    },
+    "IC142-023475": {
+        "incoming_new": 15,
+        "incoming_used": 0,
+        "consumption_new": 7,
+        "consumption_used": 0,
+        "stock_new": 8,
+        "stock_used": 0
+    },
+    "IC152200080": {
+        "incoming_new": 60,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 60,
+        "stock_used": 0
+    },
+    "IC153101480": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC155-018538": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "IC155103620": {
+        "incoming_new": 39,
+        "incoming_used": 0,
+        "consumption_new": 39,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 0
+    },
+    "IC155103860": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC157080330": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 5,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 0
+    },
+    "IC157080340": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC157180230": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "IC158262460": {
+        "incoming_new": 40,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 38,
+        "stock_used": 0
+    },
+    "IC164131660": {
+        "incoming_new": 40,
+        "incoming_used": 0,
+        "consumption_new": 38,
+        "consumption_used": 0,
+        "stock_new": 2,
+        "stock_used": 0
+    },
+    "IC177190550": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 3,
+        "stock_used": 0
+    },
+    "IC193-025887": {
+        "incoming_new": 15,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 15,
+        "stock_used": 0
+    },
+    "IC193-009951": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC193010005": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "IC193-010338": {
+        "incoming_new": 30,
+        "incoming_used": 0,
+        "consumption_new": 1,
+        "consumption_used": 0,
+        "stock_new": 29,
+        "stock_used": 0
+    },
+    "IC193-011167": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 19,
+        "consumption_used": 0,
+        "stock_new": 1,
+        "stock_used": 0
+    },
+    "IC193-022269": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 1,
+        "consumption_used": 0,
+        "stock_new": 19,
+        "stock_used": 0
+    },
+    "IC193014423": {
+        "incoming_new": 15,
+        "incoming_used": 0,
+        "consumption_new": 15,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 0
+    },
+    "IC193-021558": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 18,
+        "stock_used": 0
+    },
+    "IC526200613": {
+        "incoming_new": 40,
+        "incoming_used": 0,
+        "consumption_new": 8,
+        "consumption_used": 0,
+        "stock_new": 32,
+        "stock_used": 0
+    },
+    "IC531300117": {
+        "incoming_new": 15,
+        "incoming_used": 0,
+        "consumption_new": 1,
+        "consumption_used": 0,
+        "stock_new": 14,
+        "stock_used": 0
+    },
+    "IC531300119": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "IC531501011": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC531501028": {
+        "incoming_new": 0,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 0
+    },
+    "IC552-001046": {
+        "incoming_new": 4,
+        "incoming_used": 0,
+        "consumption_new": 4,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 0
+    },
+    "IC552-003593": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC552-001044": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 1,
+        "consumption_used": 0,
+        "stock_new": 4,
+        "stock_used": 0
+    },
+    "IC552-003488": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC558900015": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC558910160": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 5,
+        "consumption_used": 1,
+        "stock_new": 5,
+        "stock_used": -1
+    },
+    "IC561102504": {
+        "incoming_new": 15,
+        "incoming_used": 0,
+        "consumption_new": 11,
+        "consumption_used": 0,
+        "stock_new": 4,
+        "stock_used": 0
+    },
+    "IC561222419": {
+        "incoming_new": 2,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 2,
+        "stock_used": 0
+    },
+    "IC570500146": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 10,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 0
+    },
+    "IC571200545": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC571200548": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC571200549": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC572910189": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC573700148": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 8,
+        "stock_used": 0
+    },
+    "IC573700201": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 10,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 0
+    },
+    "IC574400163": {
+        "incoming_new": 2,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 2,
+        "stock_used": 0
+    },
+    "IC581400104": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC596110233": {
+        "incoming_new": 4,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 4,
+        "stock_used": 0
+    },
+    "IC596110257": {
+        "incoming_new": 6,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 6,
+        "stock_used": 0
+    },
+    "IC599953088": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "IC743000103": {
+        "incoming_new": 300,
+        "incoming_used": 0,
+        "consumption_new": 66,
+        "consumption_used": 21,
+        "stock_new": 234,
+        "stock_used": -21
+    },
+    "IC142070070": {
+        "incoming_new": 15,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 15,
+        "stock_used": 0
+    },
+    "IC552003460": {
+        "incoming_new": 3,
+        "incoming_used": 0,
+        "consumption_new": 3,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 0
+    },
+    "IC552120270": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 1,
+        "consumption_used": 0,
+        "stock_new": 4,
+        "stock_used": 0
+    },
+    "RAM294009": {
+        "incoming_new": 49,
+        "incoming_used": 0,
+        "consumption_new": 9,
+        "consumption_used": 0,
+        "stock_new": 40,
+        "stock_used": 0
+    },
+    "RAM292546": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "RAM295845": {
+        "incoming_new": 40,
+        "incoming_used": 0,
+        "consumption_new": 9,
+        "consumption_used": 0,
+        "stock_new": 31,
+        "stock_used": 0
+    },
+    "RAM290519-SER": {
+        "incoming_new": 40,
+        "incoming_used": 0,
+        "consumption_new": 13,
+        "consumption_used": 0,
+        "stock_new": 27,
+        "stock_used": 0
+    },
+    "RAM295397-SER": {
+        "incoming_new": 45,
+        "incoming_used": 0,
+        "consumption_new": 16,
+        "consumption_used": 0,
+        "stock_new": 29,
+        "stock_used": 0
+    },
+    "295830": {
+        "incoming_new": 45,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 45,
+        "stock_used": 0
+    },
+    "293376": {
+        "incoming_new": 30,
+        "incoming_used": 0,
+        "consumption_new": 27,
+        "consumption_used": 3,
+        "stock_new": 3,
+        "stock_used": -3
+    },
+    "216596": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 20,
+        "stock_used": 0
+    },
+    "293328": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "293434": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 18,
+        "stock_used": 0
+    },
+    "293876": {
+        "incoming_new": 30,
+        "incoming_used": 0,
+        "consumption_new": 1,
+        "consumption_used": 0,
+        "stock_new": 29,
+        "stock_used": 0
+    },
+    "294009": {
+        "incoming_new": 41,
+        "incoming_used": 0,
+        "consumption_new": 1,
+        "consumption_used": 0,
+        "stock_new": 40,
+        "stock_used": 0
+    },
+    "1127851": {
+        "incoming_new": 64,
+        "incoming_used": 0,
+        "consumption_new": 9,
+        "consumption_used": 0,
+        "stock_new": 55,
+        "stock_used": 0
+    },
+    "1076728": {
+        "incoming_new": 74,
+        "incoming_used": 0,
+        "consumption_new": 21,
+        "consumption_used": 0,
+        "stock_new": 53,
+        "stock_used": 0
+    },
+    "Артикул- SCSC 81454175/X": {
+        "incoming_new": 70,
+        "incoming_used": 0,
+        "consumption_new": 55,
+        "consumption_used": 0,
+        "stock_new": 15,
+        "stock_used": 0
+    },
+    "540-1191S": {
+        "incoming_new": 120,
+        "incoming_used": 0,
+        "consumption_new": 68,
+        "consumption_used": 2,
+        "stock_new": 52,
+        "stock_used": -2
+    },
+    "525-099S": {
+        "incoming_new": 55,
+        "incoming_used": 0,
+        "consumption_new": 24,
+        "consumption_used": 0,
+        "stock_new": 31,
+        "stock_used": 0
+    },
+    "541-719S": {
+        "incoming_new": 36,
+        "incoming_used": 14,
+        "consumption_new": 17,
+        "consumption_used": 0,
+        "stock_new": 19,
+        "stock_used": 14
+    },
+    "526-289S": {
+        "incoming_new": 65,
+        "incoming_used": 0,
+        "consumption_new": 27,
+        "consumption_used": 0,
+        "stock_new": 38,
+        "stock_used": 0
+    },
+    "525-329S": {
+        "incoming_new": 80,
+        "incoming_used": 0,
+        "consumption_new": 38,
+        "consumption_used": 0,
+        "stock_new": 42,
+        "stock_used": 0
+    },
+    "540-1477S": {
+        "incoming_new": 106,
+        "incoming_used": 0,
+        "consumption_new": 105,
+        "consumption_used": 0,
+        "stock_new": 1,
+        "stock_used": 0
+    },
+    "526-392S": {
+        "incoming_new": 51,
+        "incoming_used": 0,
+        "consumption_new": 22,
+        "consumption_used": 0,
+        "stock_new": 29,
+        "stock_used": 0
+    },
+    "525-137S": {
+        "incoming_new": 60,
+        "incoming_used": 0,
+        "consumption_new": 32,
+        "consumption_used": 0,
+        "stock_new": 28,
+        "stock_used": 0
+    },
+    "525-138S": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 2,
+        "stock_new": 20,
+        "stock_used": -2
+    },
+    "525-136S": {
+        "incoming_new": 18,
+        "incoming_used": 0,
+        "consumption_new": 17,
+        "consumption_used": 1,
+        "stock_new": 1,
+        "stock_used": -1
+    },
+    "525-140S": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "526-032": {
+        "incoming_new": 45,
+        "incoming_used": 0,
+        "consumption_new": 6,
+        "consumption_used": 0,
+        "stock_new": 39,
+        "stock_used": 0
+    },
+    "525-345S": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 7,
+        "consumption_used": 0,
+        "stock_new": 13,
+        "stock_used": 0
+    },
+    "525-202S": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 9,
+        "consumption_used": 0,
+        "stock_new": 11,
+        "stock_used": 0
+    },
+    "526-101S": {
+        "incoming_new": 30,
+        "incoming_used": 0,
+        "consumption_new": 10,
+        "consumption_used": 0,
+        "stock_new": 20,
+        "stock_used": 0
+    },
+    "526-022S": {
+        "incoming_new": 31,
+        "incoming_used": 0,
+        "consumption_new": 3,
+        "consumption_used": 0,
+        "stock_new": 28,
+        "stock_used": 0
+    },
+    "526-025S": {
+        "incoming_new": 29,
+        "incoming_used": 0,
+        "consumption_new": 28,
+        "consumption_used": 1,
+        "stock_new": 1,
+        "stock_used": -1
+    },
+    "541-TSMCS": {
+        "incoming_new": 75,
+        "incoming_used": 0,
+        "consumption_new": 59,
+        "consumption_used": 5,
+        "stock_new": 16,
+        "stock_used": -5
+    },
+    "541-TSACS": {
+        "incoming_new": 35,
+        "incoming_used": 1,
+        "consumption_new": 34,
+        "consumption_used": 2,
+        "stock_new": 1,
+        "stock_used": -1
+    },
+    "510-077S": {
+        "incoming_new": 25,
+        "incoming_used": 2,
+        "consumption_new": 1,
+        "consumption_used": 1,
+        "stock_new": 24,
+        "stock_used": 1
+    },
+    "525-336S": {
+        "incoming_new": 15,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 13,
+        "stock_used": 0
+    },
+    "510-078S": {
+        "incoming_new": 39,
+        "incoming_used": 0,
+        "consumption_new": 1,
+        "consumption_used": 2,
+        "stock_new": 38,
+        "stock_used": -2
+    },
+    "525-179S": {
+        "incoming_new": 30,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 30,
+        "stock_used": 0
+    },
+    "525-277": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 1,
+        "consumption_used": 0,
+        "stock_new": 19,
+        "stock_used": 0
+    },
+    "525-347S": {
+        "incoming_new": 25,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 25,
+        "stock_used": 0
+    },
+    "541-TSM4SCS": {
+        "incoming_new": 1,
+        "incoming_used": 0,
+        "consumption_new": 1,
+        "consumption_used": 1,
+        "stock_new": 0,
+        "stock_used": -1
+    },
+    "526-032S": {
+        "incoming_new": 41,
+        "incoming_used": 0,
+        "consumption_new": 5,
+        "consumption_used": 0,
+        "stock_new": 36,
+        "stock_used": 0
+    },
+    "16053": {
+        "incoming_new": 45,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 43,
+        "stock_used": 0
+    },
+    "14063": {
+        "incoming_new": 30,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 30,
+        "stock_used": 0
+    },
+    "8660": {
+        "incoming_new": 45,
+        "incoming_used": 0,
+        "consumption_new": 3,
+        "consumption_used": 0,
+        "stock_new": 42,
+        "stock_used": 0
+    },
+    "8309": {
+        "incoming_new": 75,
+        "incoming_used": 0,
+        "consumption_new": 11,
+        "consumption_used": 0,
+        "stock_new": 64,
+        "stock_used": 0
+    },
+    "7926": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "8252109": {
+        "incoming_new": 6,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 6,
+        "stock_used": 0
+    },
+    "4010979": {
+        "incoming_new": 30,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 30,
+        "stock_used": 0
+    },
+    "15208": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 5,
+        "stock_used": 0
+    },
+    "ХМК11210": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "ХМК11211": {
+        "incoming_new": 9,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 9,
+        "stock_used": 0
+    },
+    "ХМК11212": {
+        "incoming_new": 15,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 15,
+        "stock_used": 0
+    },
+    "ХМК11213": {
+        "incoming_new": 15,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 15,
+        "stock_used": 0
+    },
+    "ХМК11214": {
+        "incoming_new": 15,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 15,
+        "stock_used": 0
+    },
+    "ХМК11215": {
+        "incoming_new": 7,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 7,
+        "stock_used": 0
+    },
+    "ХМК11216": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 4,
+        "consumption_used": 0,
+        "stock_new": 6,
+        "stock_used": 0
+    },
+    "ХМК11217": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 3,
+        "consumption_used": 0,
+        "stock_new": 7,
+        "stock_used": 0
+    },
+    "ХМК11218": {
+        "incoming_new": 8,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": 6,
+        "stock_used": 0
+    },
+    "ХМК11219": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "ХМК11220": {
+        "incoming_new": 9,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 9,
+        "stock_used": 0
+    },
+    "ХМК11221": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "ХМК11222": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "ХМК11223": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "ХМК11224": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "ХМК11225": {
+        "incoming_new": 30,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 30,
+        "stock_used": 0
+    },
+    "ХМК11226": {
+        "incoming_new": 20,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 20,
+        "stock_used": 0
+    },
+    "ХМК11227": {
+        "incoming_new": 30,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 30,
+        "stock_used": 0
+    },
+    "ХМК11228": {
+        "incoming_new": 25,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 25,
+        "stock_used": 0
+    },
+    "ХМК11229": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "ХМК11230": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "ХМК11231": {
+        "incoming_new": 10,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 10,
+        "stock_used": 0
+    },
+    "ХМК11232": {
+        "incoming_new": 25,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 25,
+        "stock_used": 0
+    },
+    "ХМК11233": {
+        "incoming_new": 25,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 25,
+        "stock_used": 0
+    },
+    "ХМК11234": {
+        "incoming_new": 16,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 16,
+        "stock_used": 0
+    },
+    "ХМК11235": {
+        "incoming_new": 9,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 9,
+        "stock_used": 0
+    },
+    "ХМК11236": {
+        "incoming_new": 25,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 25,
+        "stock_used": 0
+    },
+    "ХМК11237": {
+        "incoming_new": 25,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 25,
+        "stock_used": 0
+    },
+    "ХМК11238": {
+        "incoming_new": 25,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 25,
+        "stock_used": 0
+    },
+    "541-TSA4MCS": {
+        "incoming_new": 3,
+        "incoming_used": 0,
+        "consumption_new": 1,
+        "consumption_used": 2,
+        "stock_new": 2,
+        "stock_used": -2
+    },
+    "NC175480": {
+        "incoming_new": 0,
+        "incoming_used": 0,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": -2,
+        "stock_used": 0
+    },
+    "IC552-003460": {
+        "incoming_new": 0,
+        "incoming_used": 3,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 3
+    },
+    "1085717": {
+        "incoming_new": 0,
+        "incoming_used": 5,
+        "consumption_new": 2,
+        "consumption_used": 0,
+        "stock_new": -2,
+        "stock_used": 5
+    },
+    "8074961": {
+        "incoming_new": 0,
+        "incoming_used": 7,
+        "consumption_new": 6,
+        "consumption_used": 1,
+        "stock_new": -6,
+        "stock_used": 6
+    },
+    "932587": {
+        "incoming_new": 0,
+        "incoming_used": 50,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 50
+    },
+    "526-023S": {
+        "incoming_new": 0,
+        "incoming_used": 15,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 15
+    },
+    "81454637": {
+        "incoming_new": 0,
+        "incoming_used": 12,
+        "consumption_new": 0,
+        "consumption_used": 0,
+        "stock_new": 0,
+        "stock_used": 12
+    },
+    "59002026": {
+        "incoming_new": 5,
+        "incoming_used": 0,
+        "consumption_new": 0,
+        "consumption_used": 1,
+        "stock_new": 5,
+        "stock_used": -1
+    }
+}

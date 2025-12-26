@@ -1,0 +1,2870 @@
+[
+    {
+        "article": "8074962",
+        "name": "Actuator Rotary, 8074962, Frymaster / Привод, арт. 8074962, пр-во Frymaster LLC (США)",
+        "equipment": "FRYMASTER",
+        "model": ""
+    },
+    {
+        "article": "59004111",
+        "name": "Плата управления, арт. 59004111, т.м. Menumaster, пр-во ACP Inc. (США)",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "59004013",
+        "name": "Магнетрон, арт. 59004013, т.м. Menumaster, пр-во ACP Inc. (США)",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "59114167",
+        "name": "Микропереключатель, арт. 59114167, т.м. Menumaster, пр-во ACP Inc. (США)",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "RAM295853",
+        "name": "PROBE, KIT, W/CLAMP/ Датчик температуры",
+        "equipment": "RAM",
+        "model": ""
+    },
+    {
+        "article": "RAM295820",
+        "name": "KEYPAD, MEMBRANE / Панель кнопочная",
+        "equipment": "RAM",
+        "model": ""
+    },
+    {
+        "article": "1083245",
+        "name": "Heating fan FHC 60/30 (1-Tier) / Вентилятор турбина двойной, с нагревательными элементами (тангенциальный)",
+        "equipment": "FOLLETT",
+        "model": ""
+    },
+    {
+        "article": "1052174",
+        "name": "Heating fan 1500W (1-Tier) 01258698 - heating fan kit with blind rivet bolts / threads included / Вентилятор турбина воздуходувка одинарная для одноэтажного бина с нагревательным элементом 1500Вт (тангенциальный)",
+        "equipment": "FOLLETT",
+        "model": ""
+    },
+    {
+        "article": "1084755",
+        "name": "Heating fan 1700W (2-Tier) 01228469 - heating fan kit with blind rivet bolts / threads included / Вентилятор турбина воздуходувка одинарная с гайками с нагревательным элементом 1700Вт для двухэтажного бина (тангенциальный)",
+        "equipment": "FOLLETT",
+        "model": ""
+    },
+    {
+        "article": "510-217S",
+        "name": "Панель управления слот задняя длинная DHB-BK24, BK-34 (требуется прошивка)",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "510-215S",
+        "name": "Панель управления слот передняя длинная DHB-BK24, BK-34 (требуется прошивка)",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "526-627S",
+        "name": "Platen Kit / Пластина нагревательный элемент 3400 Вт DCFT-BKCE, BKUK",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "85-144-25S",
+        "name": "Power Supply/Control Board / Плата блок питания тостера DCFT-BK 24В",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "525-329S",
+        "name": "Ball Bearing Kit / Подшипник с фланцем",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "1127646",
+        "name": "DC20 Probe / Датчик температуры NTC 5кОм при 25*С",
+        "equipment": "FOLLETT",
+        "model": ""
+    },
+    {
+        "article": "1223825",
+        "name": "Fan FHC without heaters / Двигатель вентилятора тангенциальный двойной с корпусом без ТЭНов картофельного бина",
+        "equipment": "FOLLETT",
+        "model": ""
+    },
+    {
+        "article": "526-021S",
+        "name": "Display Board Assembly / Плата дисплея тостера DCFT-BK",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "931433",
+        "name": "Уплотнение резиновое нижнее для двухдверного кулера T-15-1-G-1",
+        "equipment": "TRUE",
+        "model": "T-15-1-G-1"
+    },
+    {
+        "article": "810822",
+        "name": "Уплотнение резиновое для кулера TRUE TUC-27G (645x675 мм)",
+        "equipment": "TRUE",
+        "model": "TUC-27G"
+    },
+    {
+        "article": "810808",
+        "name": "Уплотнение резиновое верхнее для двухдверного фризера TRUE(655х675) мод. T-23F-2",
+        "equipment": "TRUE",
+        "model": "T-23-HC"
+    },
+    {
+        "article": "810878",
+        "name": "Уплотнение резиновое нижнее для двухдверного фризера TRUE(650х657) мод.T-23F-2",
+        "equipment": "TRUE",
+        "model": "T-23"
+    },
+    {
+        "article": "6025243",
+        "name": "Уплотнение магнитное двери холодильника SKSR",
+        "equipment": "SILVER KING",
+        "model": "SKSR/CEU1"
+    },
+    {
+        "article": "8261270",
+        "name": "Frymaster 8261270 Motor / Двигатель помпы RE",
+        "equipment": "FRYMASTER",
+        "model": ""
+    },
+    {
+        "article": "8262193",
+        "name": "Frymaster 8262193 Element / Элемент нагревательный 230V 7,0KW RE",
+        "equipment": "FRYMASTER",
+        "model": ""
+    },
+    {
+        "article": "8262212",
+        "name": "Probe preplacement kit, 8262212, FryMaster / Датчик температуры, арт. 8262212, пр-во Frymaster LLC (США)",
+        "equipment": "FRYMASTER",
+        "model": ""
+    },
+    {
+        "article": "1082156",
+        "name": "Control Board Assembly, 1082156, Frymaster / Плата управления, арт. 1082156, пр-во Frymaster LLC (США)",
+        "equipment": "FRYMASTER",
+        "model": ""
+    },
+    {
+        "article": "1085721",
+        "name": "Actuator Board Assembly, 1085721, Frymaster / Плата управления, арт. 1085721, пр-во Frymaster LLC (США)",
+        "equipment": "FRYMASTER",
+        "model": ""
+    },
+    {
+        "article": "8263107",
+        "name": "Controller, 8263107, Frymaster / Контроллер, арт. 8263107, пр-во Frymaster LLC (США)",
+        "equipment": "FRYMASTER",
+        "model": ""
+    },
+    {
+        "article": "1082805",
+        "name": "PCB Board, 1082805, Frymaster / Плата управления, арт. 1082805, пр-во Frymaster LLC (США)",
+        "equipment": "FRYMASTER",
+        "model": ""
+    },
+    {
+        "article": "8263301",
+        "name": "Controller, 8263301, Frymaster / Контроллер, арт. 8263301, пр-во Frymaster LLC (США)",
+        "equipment": "FRYMASTER",
+        "model": ""
+    },
+    {
+        "article": "1080639",
+        "name": "Pump, Topoff, Shurflo,24V, LOV 1080639 Frymaster / Насос, арт. 1080639, пр-во Frymaster LLC (США)",
+        "equipment": "FRYMASTER",
+        "model": ""
+    },
+    {
+        "article": "59174525",
+        "name": "Мотор, арт. 59174525, т.м. Menumaster, пр-во ACP Inc. (США)",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "59114168",
+        "name": "Рамка, арт. 59114168, т.м. Menumaster, пр-во ACP Inc. (США)",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "59154460",
+        "name": "Крышка верхняя, арт. 59154460, т.м. Menumaster, пр-во ACP Inc. (США)",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "14119064",
+        "name": "Дверь, арт. 14119064, т.м. Menumaster, пр-во ACP Inc. (США)",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "20181801",
+        "name": "Стекло внутреннее, арт. 20181801, т.м. Menumaster, пр-во ACP Inc. (США)",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "59114175",
+        "name": "Замок, арт. 59114175, т.м. Menumaster, пр-во ACP Inc. (США)",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "14159092",
+        "name": "Керамическое основание в комплекте с герметиком, арт. 14159092, т.м. Menumaster, пр-во ACP Inc. (США)",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "14119059",
+        "name": "Петля дверная, арт. 14119059, т.м. Menumaster, пр-во ACP Inc. (США)",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "59174529",
+        "name": "Панель управления, арт. 59174529, т.м. Menumaster, пр-во ACP Inc. (США)",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "59114146",
+        "name": "Трансформатор, арт. 59114146, т.м. Menumaster, пр-во ACP Inc. (США)",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "14179128",
+        "name": "Door hinge kit 14179128, Menumaster, ACP Inc. (USA) / Комплект петель, арт. 14179128, т.м. Menumaster, пр-во ACP Inc. (США)",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "14179118",
+        "name": "14179118 - Двигатель верхней антенны + антенна, набор",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "14179122",
+        "name": "14179122 - Двигатель нижней антенны + антенна, набор",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "150197",
+        "name": "150197 - Двигатель верхней антенны + антенна, набор.",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "12133901",
+        "name": "12133901 - Ручка двери DEC18E2",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "59004095",
+        "name": "59004095 - Антенна в сборе",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "59124202",
+        "name": "59124202 - Потолок камеры пластик DEC18E2",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "2083582",
+        "name": "Нижняя планка диспенсера, арт.  2083582, пр-во Franke Foodservice Systems GmbH (Германия)",
+        "equipment": "FRANKE",
+        "model": ""
+    },
+    {
+        "article": "2083557",
+        "name": "Планка доводчика двери, арт. 2083557, пр-во Franke Foodservice Systems GmbH (Германия)",
+        "equipment": "FRANKE",
+        "model": ""
+    },
+    {
+        "article": "1563492",
+        "name": "Фильтр-осушитель, арт. 1563492, пр-во Franke Foodservice Systems GmbH (Германия)",
+        "equipment": "FRANKE",
+        "model": ""
+    },
+    {
+        "article": "2083567",
+        "name": "Резинка уплотнительная, арт. 2083567, пр-во Franke Foodservice Systems GmbH (Германия)",
+        "equipment": "FRANKE",
+        "model": ""
+    },
+    {
+        "article": "2083566",
+        "name": "Фильтр воздушный, арт. 2083566, пр-во Franke Foodservice Systems GmbH (Германия)",
+        "equipment": "FRANKE",
+        "model": ""
+    },
+    {
+        "article": "2071645",
+        "name": "Концевой выключатель, арт. 2071645, пр-во Franke Foodservice Systems GmbH (Германия)",
+        "equipment": "FRANKE",
+        "model": ""
+    },
+    {
+        "article": "2083651",
+        "name": "Клапан расширительный, арт. 2083651, пр-во Franke Foodservice Systems GmbH (Германия)",
+        "equipment": "FRANKE",
+        "model": ""
+    },
+    {
+        "article": "19000746/2083636",
+        "name": "CASTER RIGID PLATE, 2083636, Franke / Колесо диспенсера со стопором, арт. 19000746/2083636, пр-во Franke Foodservice Systems GmbH (Германия)",
+        "equipment": "FRANKE",
+        "model": ""
+    },
+    {
+        "article": "2083590",
+        "name": "Drive motor, 2083590, Franke / Мотор, арт. 2083590, пр-во Franke Foodservice Systems GmbH (Германия)",
+        "equipment": "FRANKE",
+        "model": ""
+    },
+    {
+        "article": "2083565",
+        "name": "Load cell, 2083565, Franke / Датчик тензометрический, арт. 2083565, пр-во Franke Foodservice Systems GmbH (Германия)",
+        "equipment": "FRANKE",
+        "model": ""
+    },
+    {
+        "article": "2084625",
+        "name": "SWIVEL CASTER, 2084625, Franke / Колесо диспенсера, арт. 562501/2084625, пр-во Franke Foodservice Systems GmbH (Германия)",
+        "equipment": "FRANKE",
+        "model": ""
+    },
+    {
+        "article": "2118305",
+        "name": "CONTROL BOARD, 2118305, Franke / Плата управления, арт. 2118305, пр-во Franke Foodservice Systems GmbH (Германия",
+        "equipment": "FRANKE",
+        "model": ""
+    },
+    {
+        "article": "1570577",
+        "name": "1570577 - Fan with power cord, 1570577, Franke / Двигатель вентилятора конденсатора, арт. 1570577, пр-во Franke Foodservice Systems GmbH (",
+        "equipment": "FRANKE",
+        "model": ""
+    },
+    {
+        "article": "2133769",
+        "name": "2133769 - CONTROL BOARD, 2133769, Franke / Плата управления, арт. 2133769, пр-во Franke Foodservice Systems GmbH (Германия)",
+        "equipment": "FRANKE",
+        "model": ""
+    },
+    {
+        "article": "NC25919",
+        "name": "Nieco 25919 Temperature Control, Electric, PID /Контроллер температуры (P/N NC25919)",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC23159",
+        "name": "Nieco 23159 Speed Control, Multi-Channel / Контроллер скорости многоканальный (P/N NC23159)",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC17932",
+        "name": "Nieco 17932 Gearmotor, 24VDC, Brushless, Offset Shaft / Двигатель привода конвейера JF94E (P/N NC17932)",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC18447",
+        "name": "BLOWER / Вентилятор (турбина)",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC20786",
+        "name": "GEAR MOTOR,DC,BRUSHLESS,REVERS / Двигатель с редуктором JF63, JF93",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC6027",
+        "name": "CHAIN,ROLLER, #35 / Цепь привода конвейра и загрузчика JF94E",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC10291",
+        "name": "Воспламенитель, пр-во Nieco Corporation (США)",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC18998",
+        "name": "Вал, пр-во Nieco Corporation (США)",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "175480",
+        "name": "Катализатор, пр-во Duke Manufacturing Co. (США)",
+        "equipment": "DUKE",
+        "model": ""
+    },
+    {
+        "article": "NC19970",
+        "name": "Отражатель пламени газового бройлера",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC10627",
+        "name": "Nieco 10627 Bearing, Clip, Flanged, 1/2\" ID, 9/16\" Mount / Втулка, арт. 10627, пр-во Nieco Corporation (США)",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC15617",
+        "name": "Планка конвейера загрузчика JF94E",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC17409",
+        "name": "Цепь конвейерная загрузчика",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "175485",
+        "name": "Инструмент для чистки бройлера",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC17899",
+        "name": "Звездочка двигателя JF94, JF63, 10 зубьев",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC18861",
+        "name": "Термопара, датчик температуры",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC22297",
+        "name": "Подшипник пластиковый, правый",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC22348",
+        "name": "Загрузчик конвейер с планками левый",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "600214K",
+        "name": "Элемент нагревательный №4 230В (DUKE)",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "27431-20860",
+        "name": "27431-20860 - Nieco 20860 Incendalyst, 8 x 15, JF62/JF6 / Катализатор, арт. 20860, пр-во Nieco Corporation (США)",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC20888",
+        "name": "27430-20888 - Nieco 20888 Drive Unit Push Bar, 7\" Belt, Left Hand/ Конвейер подачи, арт. 20888, пр-во Nieco Corporation (США)",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC35900",
+        "name": "35900 - Nieco 35900 Flanged Bushing, 3/4ID / Втулка фланцевая, арт. 35900, пр-во Nieco Corporation (США)",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "7000739",
+        "name": "Плата управления, 7000739, пр-во A.J.Antunes & Co. (США)( Требутся прошивка, уточнить у Вистекс)",
+        "equipment": "A.J.Antunes & Co.",
+        "model": ""
+    },
+    {
+        "article": "7001310",
+        "name": "Лента конвейерная, арт. 7001310, пр-во A.J.Antunes & Co. (США)",
+        "equipment": "A.J.Antunes & Co.",
+        "model": ""
+    },
+    {
+        "article": "7002108",
+        "name": "Комплект подшипников, арт. 7002108, пр-во A.J.Antunes & Co. (США)",
+        "equipment": "A.J.Antunes & Co.",
+        "model": ""
+    },
+    {
+        "article": "7000207",
+        "name": "Колесо зубчатое, арт. 7000207, пр-во A.J.Antunes & Co. (США)",
+        "equipment": "A.J.Antunes & Co.",
+        "model": ""
+    },
+    {
+        "article": "7001339",
+        "name": "Термостат аварийный, арт. 7001339, пр-во A.J.Antunes & Co. (США)",
+        "equipment": "A.J.Antunes & Co.",
+        "model": ""
+    },
+    {
+        "article": "7001311",
+        "name": "Лента конвейерная, арт. 7001311, пр-во A.J.Antunes & Co. (США)",
+        "equipment": "A.J.Antunes & Co.",
+        "model": ""
+    },
+    {
+        "article": "33-2920-5000",
+        "name": "Пл.пистон нижний WMF 5000S 33-2920-5000 /Германия/",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2629-4000",
+        "name": "Темпер.датчик NTS 33-2629-4000 /Германия/",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33.2989.2000",
+        "name": "Миксер молока Dynamic 33-2928-1000 /Германия/",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2989-2000",
+        "name": "Миксер молочный для кофемашины WMF",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2895-6000",
+        "name": "Миксер порошка в сборе 33-2895-6000 /Германия/ ( не отгружать)",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-1291-0000",
+        "name": "Уплотнит.кольцо варочной группы 5000S 33-1291-0000 /Германия/",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-4070-4000",
+        "name": "Воздушный насос Dynamic Milk 33-4070-4000 /Германия/",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2919-8000",
+        "name": "Сервисный набор DynMilk 60000 33-2919-8000 /Германия/",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2919-5000",
+        "name": "0695-ЧЕЛ Челябинск ул Российская 194 ТЦ Радуга 2 этаж",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-4118-7000",
+        "name": "Контейнер охладителя молока 9,5 л. 33-4118-7000 /Германия/",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2593-6000",
+        "name": "Контейнер для промывки кофемашины 33-2593-6000 /Германия/",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2887-1200",
+        "name": "Контейнер для отраб. кофе 1500S 33-2887-1200 /Германия/",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2593-7000",
+        "name": "Крышка контейнера для промывки 33-2593-7000 /Германия/",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-4118-6000",
+        "name": "Крышка емкости для молока 33-4118-6000 охл.9,5 л /Германия/",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2925-8000",
+        "name": "Жернова кофемолки, комплект для кофемашины 5000S+  33-2925-8000 (Германия)",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-7007-1412",
+        "name": "Жернова кофемолки",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2673-0000",
+        "name": "WMF 3326730000 Pump Head/3326730000 Помпа без электродвигателя",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-4081-4200",
+        "name": "WMF 3340814200 VALVE 2/2 I.D.2.5 LINKED, NO LARGE C/Клапан",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2919-9100",
+        "name": "WMF 3329199100 Service KIT 5000S/Сервисный набор 2 для 5000S",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2277-6099",
+        "name": "Бойлер ВМФ Престо 1.2л",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-4109-2000",
+        "name": "Пережимной клапан нового образца",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2624-6000",
+        "name": "Пережимной клапан нового образца",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2646-9100",
+        "name": "Молочная помпа динамик  милк",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2633-7000",
+        "name": "Каплеуловитель",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2633-9000",
+        "name": "Поддон бункера отходов кофе",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-4025-0199",
+        "name": "Панель управления",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2628-1199",
+        "name": "Силовая плата",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2587-3000",
+        "name": "Металлический соеденитель помпы ротационной 6 мм",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2021-5000",
+        "name": "Соеденитель помпы ротационной угловой пластиковый",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2263-8100",
+        "name": "Счётчик воды",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-1445-7000",
+        "name": "Т образный пастиковый соеденитель 6 мм",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2628-3199",
+        "name": "Блок питания в сборе",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-4028-3000",
+        "name": "Датчик давления 16 бар",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2260-3000",
+        "name": "Реле нагрева бойлеров двухканальное",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2274-7000",
+        "name": "Электромагнитная катушка клапана большая",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2273-8000",
+        "name": "Электромагнитная катушка клапана малая",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2274-2000",
+        "name": "фиксирующее кольцо для клапана 6 мм",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2274-0000",
+        "name": "Уплотнительное кольцо для клапана 6 мм",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2274-1000",
+        "name": "гайка фиксации трубки клапана 6 мм",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-4069-4000",
+        "name": "Пропорциональный клапан 3.0. без катушки",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2694-0200",
+        "name": "Электромагнитный клапан 2/2 NW2.5,",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2694-0100",
+        "name": "Электромагнитный клапан 2/2 i.d.2.5",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-4081-4000",
+        "name": "Электромагнитный клапан 2/2 i.d.2.5",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2694-1000",
+        "name": "Электромагнитный клапан  2/2 i.d.4.5",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2641-5000",
+        "name": "Зглушка клапана",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-4004-2000",
+        "name": "Уплотнительное кольцо группы клапанов",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2275-0000",
+        "name": "Гайка фиксации трубки клапана 8 мм",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2276-6099",
+        "name": "Бойлер горячей воды 2900 ват",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2688-7000",
+        "name": "Термозащита бойлера",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2820-5199",
+        "name": "Электрод уровня воды парового бойлера",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2298-6000",
+        "name": "Трубка заполнения парового бойлера",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2646-6000",
+        "name": "Латунный т образный коннектор парового бойлера",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-7007-4486",
+        "name": "фиксатор нижнего поршня варочного блока",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "471440",
+        "name": "Винт фиксатора нижнего поршня",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-7006-0893",
+        "name": "Уплотнительное кольцо верхнего поршня.",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-1290-8000",
+        "name": "Резиновое кольцо нижнего поршня",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2908-2000",
+        "name": "Двигатель привода варочного блока с пластинами.",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2592-8000",
+        "name": "Резиновые опоры привода варочного блока",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2433-0000",
+        "name": "Датчик положения варочного модуля",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2253-2000",
+        "name": "Электродвигатель кофемолки",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2351-2000",
+        "name": "Блокировочная пластина бункра зерна",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2928-1100",
+        "name": "Миксер молока",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-4073-5000",
+        "name": "Коннектор на трубку молока",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2408-5000",
+        "name": "Замок блокировки контейнеров",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-4017-7000",
+        "name": "Обратный клапан Динамик милк",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-4035-8000",
+        "name": "Контроллер двигателя молочного миксера",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-4132-0000",
+        "name": "Уплотнитель двери холодильника",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2649-7000",
+        "name": "Шлейф кабельный",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2275-3000",
+        "name": "уплотнительное кольцо клапана 8 мм",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "27403",
+        "name": "БОЙЛЕР 0,8Л_230В-2900ВТ",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2272-1000",
+        "name": "Трубка подачи воды бойлера гор.воды",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33-2889-1000",
+        "name": "Сервисный набор шоколада",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "IC102-006742",
+        "name": "IC102-006742 Крышка поддона",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC102061300",
+        "name": "IC102061300 Панель передняя",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC102061730",
+        "name": "IC102061730 Панель передняя в сборе",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC102094350",
+        "name": "IC102094350 Панель воздушного охлаждения",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC102097350",
+        "name": "IC102097350 Панель воздушного охлаждения",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC102-014989",
+        "name": "IC102-014989 Крышка",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC102152560",
+        "name": "IC102152560 Крышка",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC102159350",
+        "name": "IC102159350 Каплесборник",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC102159870",
+        "name": "IC102159870 Лоток для сбора капель",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC107166100",
+        "name": "IC107166100 Держатель мотор-редуктора",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC107166123",
+        "name": "IC107166123 Держатель стакана",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC112000330",
+        "name": "IC112000330 Ящик сиропный",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC118-013381",
+        "name": "IC118-013381 Пистон стальной",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC118098200",
+        "name": "IC118098200 Узел выдачи коктейля",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC118103060",
+        "name": "IC118103060 Узел выдачи мороженного",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC118134024",
+        "name": "IC118134024 Пистон",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC118170590",
+        "name": "IC118170590 Держатель ручки",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC118170800",
+        "name": "IC118170800 Пластина закрывающая",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC129-018951",
+        "name": "IC129-018951 Корпус помпы в сборе Мороженное",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC129-018947",
+        "name": "IC129-018947 Корпус помпы в сборе Коктейль",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC129-018954",
+        "name": "IC129-018954 Помпа коктейль",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC129-019575",
+        "name": "IC129-019575 Помпа мороженное",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC129-017172",
+        "name": "IC129-017172 Трубка высого давления",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC129-017173",
+        "name": "IC129-017173 Трубка высокого давления",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC141116510",
+        "name": "IC141116510 Нож битера коктейля",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC142-014493",
+        "name": "IC142-014493 Стержень металлический",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC142-023475",
+        "name": "IC142-023475 Мешалка 3XL",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC152200080",
+        "name": "IC152200080 Комплект шестеренок для помпы, пластик",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC153101480",
+        "name": "IC153101480 Маховик",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC155-018538",
+        "name": "IC155-018538 Датчик",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC155103620",
+        "name": "IC155103620 Вал мешалки резервуара",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC155103860",
+        "name": "IC155103860 Вал помпы металлический",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC157080330",
+        "name": "IC157080330 Редуктор битера мороженое",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC157080340",
+        "name": "IC157080340 Редуктор вала",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC157180230",
+        "name": "IC157180230 Контрвал",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC158262460",
+        "name": "IC158262460 Крышка IMSA",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC164131660",
+        "name": "IC164131660 Держатель вала резервуара",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC177190550",
+        "name": "IC177190550 Держатель сиропной линии",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC193-025887",
+        "name": "IC193-025887 Ремкомплект датчика",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC193-009951",
+        "name": "IC193-009951 Ремкомплект конденсатора",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC193010005",
+        "name": "IC193010005 Фильтр воздушный",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC193-010338",
+        "name": "IC193-010338 Набор запчастей полугодовой",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC193-011167",
+        "name": "IC193-011167 Ремкомплект (12 месяцев)",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC193-022269",
+        "name": "IC193-022269 Скребок для мороженого",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC193014423",
+        "name": "IC193014423 Ремкомплект вентилятора",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC193-021558",
+        "name": "IC193-021558 Набор щеток",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC526200613",
+        "name": "IC526200613 Подшипник вала мешалки резервуара",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC531300117",
+        "name": "IC531300117 Ремень битера мороженого",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC531300119",
+        "name": "IC531300119 Ремень приводной",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC531501011",
+        "name": "IC531501011 Ремень",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC531501028",
+        "name": "IC531501028 Ремень",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC552-001046",
+        "name": "IC552-001046 Мотор биттера мороженого",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC552-003593",
+        "name": "IC552-003593 Мотор",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC552-001044",
+        "name": "IC552-001044 Вентилятор",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC552-003488",
+        "name": "IC552-003488 Мотор",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC558900015",
+        "name": "IC558900015 Редуктор",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC558910160",
+        "name": "IC558910160 Двигатель привода мешалок резервуара",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC561102504",
+        "name": "IC561102504 Компрессор DORIN",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC561222419",
+        "name": "IC561222419 Компрессор",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC570500146",
+        "name": "IC570500146 Актуатор",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC571200545",
+        "name": "IC571200545 Реле",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC571200548",
+        "name": "IC571200548 Реле",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC571200549",
+        "name": "IC571200549 Реле",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC572910189",
+        "name": "IC572910189 Датчик уровня смеси",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC573700148",
+        "name": "IC573700148 Плата управления мороженного",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC573700201",
+        "name": "IC573700201 Плата управленя коктейля",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC574400163",
+        "name": "IC574400163 Тэн",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC581400104",
+        "name": "IC581400104 Фильтр-осушитель",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC596110233",
+        "name": "IC596110233 Помпа для топпинга",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC596110257",
+        "name": "IC596110257 Помпа для топпинга",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC599953088",
+        "name": "IC599953088 Переходник В100",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC743000103",
+        "name": "IC743000103 Вазелин",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC142070070",
+        "name": "IC142070070 - Мешалка стальная",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC552003460",
+        "name": "IC552003460 - Мотор",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "IC552120270",
+        "name": "IC552120270-Двигатель",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "RAM294009",
+        "name": "Accumulator Motor Kit/ Комплект аккумуляторного двигателя",
+        "equipment": "RAM",
+        "model": ""
+    },
+    {
+        "article": "RAM292546",
+        "name": "Drum Motor/Gearbox Kit, Brushless/Комплект барабанного двигателя/коробки передач, бесщеточный",
+        "equipment": "RAM",
+        "model": ""
+    },
+    {
+        "article": "RAM295845",
+        "name": "FILTER, CONDENSER / Фильтр конденсатора 200Fx фреон",
+        "equipment": "RAM",
+        "model": ""
+    },
+    {
+        "article": "RAM290519-SER",
+        "name": "Circuit Board Ram 290519 / Плата управления, арт. RAM290519-SER, пр-во Taylor Commercial Foodservice LLC (США)",
+        "equipment": "RAM",
+        "model": ""
+    },
+    {
+        "article": "RAM295397-SER",
+        "name": "Control Board Ram 295397 / Плата управления, арт. RAM295397-SER, пр-во Taylor Commercial Foodservice LLC (США)",
+        "equipment": "RAM",
+        "model": ""
+    },
+    {
+        "article": "295830",
+        "name": "Seal RAM 295830 / Резинка уплотнительная, арт. 295830, пр-во Taylor Commercial Foodservice LLC (США)",
+        "equipment": "RAM",
+        "model": ""
+    },
+    {
+        "article": "293376",
+        "name": "Flap door RAM 293376 / Заслонка, арт. 293376, пр-во Taylor Commercial Foodservice LLC (США)",
+        "equipment": "RAM",
+        "model": ""
+    },
+    {
+        "article": "216596",
+        "name": "Castor RAM 216596 / Колесо переднее, арт. 216596, пр-во Taylor Commercial Foodservice LLC (США)",
+        "equipment": "RAM",
+        "model": ""
+    },
+    {
+        "article": "293328",
+        "name": "Disk RAM 293328 / Диск датчика положения створок, арт. 293328, пр-во Taylor Commercial Foodservice LLC (США)",
+        "equipment": "RAM",
+        "model": ""
+    },
+    {
+        "article": "293434",
+        "name": "Castor RAM 293434 / Колесо заднее, арт. 293434, пр-во Taylor Commercial Foodservice LLC (США)",
+        "equipment": "RAM",
+        "model": ""
+    },
+    {
+        "article": "293876",
+        "name": "Accumulator Home Sensor RAM 293876 / Датчик положения створок, арт. 293876, пр-во Taylor Commercial Foodservice LLC (США)",
+        "equipment": "RAM",
+        "model": ""
+    },
+    {
+        "article": "294009",
+        "name": "Motor Ram 294009 / Мотор, арт. RAM294009, пр-во Taylor Commercial Foodservice LLC (США)",
+        "equipment": "RAM",
+        "model": ""
+    },
+    {
+        "article": "1127851",
+        "name": "Controller / Контроллер температуры DC-20F SSR 12V",
+        "equipment": "FOLLETT",
+        "model": ""
+    },
+    {
+        "article": "1076728",
+        "name": "Heating controller DC20 230V 16A2 channels / Контроллер температуры двойной тепловой DC-20F 16А+16А",
+        "equipment": "FOLLETT",
+        "model": ""
+    },
+    {
+        "article": "SCSC 81454175/X",
+        "name": "Испаритель для льда в кубиках (Half Dice) в сборе, для ледогенераторов Scotsman модели MV606",
+        "equipment": "Испарители",
+        "model": ""
+    },
+    {
+        "article": "540-1191S",
+        "name": "Плата главная интерфейсная DHB-BK24, BK34 (требуется прошивка)",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "525-099S",
+        "name": "Натяжной механKit Service Tensioner 525-099S Prince Castle / Комплект натяжителя цепи, арт. 525-099S, пр-во Prince Castle LLC (США)изм звездочка тостера DCFT-BK правый (правильный)",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "541-719S",
+        "name": "Плата панель температуры, Prince Castle 541-719S Display/Pc Board Kit",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "526-289S",
+        "name": "Drive Train Kit Assembly Kit / Привод цепной набор звездочки DCFT-BK",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "540-1477S",
+        "name": "Prince Castle 540-1477S KIT BOARD DUAL UPGRADE CE 3X4 /Плата управления №1 (с гнездом Ethernet) и №2 набор",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "526-392S",
+        "name": "Prince Castle 526-392S Idler Sprocket Kit / Звездочка тостера 14 зубьев для DCFT-BK",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "525-137S",
+        "name": "Drive Train Service Kit 525-137S / Сервисный комплект привода конвейера, арт. 525-137S, пр-во Prince Castle LLC (США)",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "525-138S",
+        "name": "Drive Chain 525-138S Prince Castle / Цепь привода, арт. 525-138S, пр-во Prince Castle LLC (США)",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "525-136S",
+        "name": "Main Board PC 525-136S Prince Castle / Плата управления, арт. 525-136S, пр-во Prince Castle LLC (США)",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "525-140S",
+        "name": "Spring Shield Kit 525-140S Prince Castle / Комплект пружин, арт. 525-140S, пр-во Prince Castle LLC (США)",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "526-032",
+        "name": "Handle 526-032 Prince Castle / Ручка, арт. 526-032, пр-во Prince Castle LLC (США)",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "525-345S",
+        "name": "Cut Off Switch 525-345S Prince Castle / Выключатель, арт. 525-345S, пр-во Prince Castle LLC (США)",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "525-202S",
+        "name": "Bun Splitter 525-202S Prince Castle / Крышка верхняя, арт. 525-202S, пр-во Prince Castle LLC (США)",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "526-101S",
+        "name": "Kit Service Tensioner 526-101S Prince Castle / Комплект натяжителя цепи, арт. 526-101S, пр-во Prince Castle LLC (США)",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "526-022S",
+        "name": "Probe Kit with Thermal Compond and Bracket 526-022S Prince Castle / Датчик температуры, арт. 526-022S, пр-во Prince Castle LLC (США)",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "526-025S",
+        "name": "Motor Conveyor, 526-025S, Prince Castle / Привод конвейера, 526-025S, Prince Castle",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "541-TSMCS",
+        "name": "Main Timer Button Bar Kit 541-TSMCS Prince Castle / Панель кнопочная основная, арт. 541-TSMCS, пр-во Prince Castle LLC (США)",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "541-TSACS",
+        "name": "Панель кнопочная дополнительная, арт. 541-TSACS, пр-во Prince Castle LLC (США)",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "510-077S",
+        "name": "Button Bar Service Kit 510-077S Prince Castle / Панель управления передняя короткая, арт. 510-077S, пр-во Prince Castle LLC (США)",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "525-336S",
+        "name": "Комплект натяжителей, арт. 525-336S, пр-во Prince Castle LLC (США) / Tensioner For Belt 525-336S Prince Castle",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "510-078S",
+        "name": "Панель управления слот задняя короткая  DHB-BK42",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "525-179S",
+        "name": "Конвейер тостера цепь 1 шт. DCFT-BK",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "525-277",
+        "name": "Дверь для тостера",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "525-347S",
+        "name": "Комплект запасных частей",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "541-TSM4SCS",
+        "name": "Панель кнопочная основная DHB-BK47C",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "16053",
+        "name": "Датчик уровня воды, арт. 000016053 / Water Level Probe 000016053",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "14063",
+        "name": "Клапан дренажный, арт. 000014063 / Dump Valve 000014063",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "8660",
+        "name": "Датчик толщины льда, арт. 000008660 / Ice Thickness Probe Assembly 000008660",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "8309",
+        "name": "Плата управления, арт. 000008309 / Control Board 000008309",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "7926",
+        "name": "Панель сенсорная, арт. 000007926 / Touch Pad with Housing 000007926",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "8252109",
+        "name": "Насос водяной, Water Pump 8252109",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "4010979",
+        "name": "Шторка водяная, арт. 4010979",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "15208",
+        "name": "Плата управления, арт. 000015208",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "ХМК11210",
+        "name": "Компрессор спиральный YF20E1S-Q100",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11211",
+        "name": "Компрессор спиральный YF29E1S-Q100",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11212",
+        "name": "Компрессор спиральный YF35E1S-Q100",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11213",
+        "name": "Компрессор спиральный YF41E1S-Q100",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11214",
+        "name": "Компрессор спиральный YM34E1S-100",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11215",
+        "name": "Конденсаторный блок SEST 351-8 (10157375)",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11216",
+        "name": "Конденсаторный блок SEST 451-18 (10157377)",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11217",
+        "name": "Испаритель SBK-82-330-GS-LT-WF17",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11218",
+        "name": "Испаритель SBK-62-330-GS-HT-WF17",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11219",
+        "name": "Испаритель SBK-82-235-GS-LT-WF01",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11220",
+        "name": "Испаритель SBK-82-430-GS-LT-WF17",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11221",
+        "name": "Вентилятор осевой YWF4Е-450S",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11222",
+        "name": "Вентилятор осевой Weiguang YWF4D-450S-102/60-G",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11223",
+        "name": "Вентилятор осевой YWF4D-500S",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11224",
+        "name": "Вентилятор осевой YWF4Е-500S",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11225",
+        "name": "Реле давления Frigopoint FP-PRH-30A",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11226",
+        "name": "Датчик температуры Carel NTC  HP,IP67,1,5MT, -50...105 (S01034FA1187A1500/ NTC015HP00)",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11227",
+        "name": "Реле давления Frigopoint FP-PRH-30A",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11228",
+        "name": "Контактор модульный NCH8-20/20 20A 2NO AC220/230B  50Гц  (СHINT)",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11229",
+        "name": "Датчик температуры Carel NTC (IP67; 3,0м; 6х15мм пластик); NTC030НР00",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11230",
+        "name": "РНПП-311М, Трехфазное реле напряжения и контроля фаз",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11231",
+        "name": "Вставка клапанная для ТРВTIO-001_800534",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11232",
+        "name": "Автоматический выключатель NB1-63 1P 6A 6kA х-ка C (DB)(СHINT)",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11233",
+        "name": "Автоматический выключатель NB1-63 1P 16A 6kA х-ка  C (DB) (СHINT)",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11234",
+        "name": "Автоматический выключатель NB1-63H 3P 25A 10kA х-ка  C(R) (СHINT)",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11235",
+        "name": "Автоматический выключатель NB1-63H 3P 25A 6kA х-ка  C(DB) (СHINT)",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11236",
+        "name": "Автоматический выключатель NB1-63 3P 16A 6kA х-ка  C (DB) (СHINT)",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11237",
+        "name": "Автоматический выключатель NB1-63 1P 25A 6kA х-ка C (DB) (СHINT)",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "ХМК11238",
+        "name": "Автоматический выключатель NB1-63 3P 32A 6kA х-ка  C (DB) (СHINT)",
+        "equipment": "ХМК",
+        "model": ""
+    },
+    {
+        "article": "526-032S",
+        "name": "Ручка черная пластиковая тостера DCFT-BK",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "541-TSA4MCS",
+        "name": "541-TSA4MCS - Панель кнопочная дополнительная DHB-BK47C",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "IC552-003460",
+        "name": "Мотор",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "54944",
+        "name": "Переходник помпы входа смеси 8634, C602, C606 (упрощ. помпа кокт.) синий",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "54825",
+        "name": "Переходник помпы входа смеси 8634, C602, C606, C708 (упрощ. помпа морож.) красный",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "X44797",
+        "name": "Мешалка смеси в хоппере (агитатор) для 8634, PH90, C602, C606, PH61",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "X65368",
+        "name": "Крышка пластиковая бака смеси C602,С606 верхняя (чёрная)",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "X49463-94",
+        "name": "Набор резиновых уплотнений для C602, C606",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "X63146",
+        "name": "Набор резиновых уплотнений для C706/C708",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "X59304",
+        "name": "Линия сиропная к двери C602 (для жидкого сиропа)",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "X55825SER2",
+        "name": "Дверь одноклапанная коктейля для C602, С606",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "X57332-SER",
+        "name": "Дверь одноклапанная для C602, C708 (сторона мороженого)",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "X35800",
+        "name": "Комплект щеток для  машин TAYLOR 8664",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "X56652",
+        "name": "Линия сиропная C602 к дверце морозильн. цилиндра (для густого сиропа)",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "013102-35",
+        "name": "Двигатель битера коктейля 1.0 HP",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "021522-35",
+        "name": "Двигатель битера мороженого 8664, 8657, 8634, 8756, C706, C708, C602, C606, PH71, PH84",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "1085717",
+        "name": "Плата автодолива FQ30",
+        "equipment": "FRYMASTER",
+        "model": ""
+    },
+    {
+        "article": "8074961",
+        "name": "Актуатор синий сливного крана полной ванны FQE30",
+        "equipment": "FRYMASTER",
+        "model": ""
+    },
+    {
+        "article": "8103754",
+        "name": "Кран шаровой возврата масла под актуатор",
+        "equipment": "FRYMASTER",
+        "model": ""
+    },
+    {
+        "article": "8100278",
+        "name": "Кран шаровой 1/2, возврата масла фильтровальной системы",
+        "equipment": "FRYMASTER",
+        "model": ""
+    },
+    {
+        "article": "8064145",
+        "name": "Клапан сливной   1 1/4\" (для фритюрницы)",
+        "equipment": "FRYMASTER",
+        "model": ""
+    },
+    {
+        "article": "8104353",
+        "name": "Кран шаровой сливной под актуатор",
+        "equipment": "FRYMASTER",
+        "model": ""
+    },
+    {
+        "article": "932587",
+        "name": "Уплотнение резин. для двери прилав. кулера TRUE 670X670мм 315-M4 Schwarz 65,7 x 65,7 cm",
+        "equipment": "TRUE",
+        "model": ""
+    },
+    {
+        "article": "526-023S",
+        "name": "Вентилятор 24В, 40х40х20 6500 об/мин",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "7000644",
+        "name": "Стержень крышки конвейера",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "81454637",
+        "name": "Водяной насос SCCM",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "600211K",
+        "name": "Элемент нагревательный №3 230В",
+        "equipment": "DUKE",
+        "model": ""
+    },
+    {
+        "article": "600217K",
+        "name": "Элемент нагревательный №5 230В",
+        "equipment": "DUKE",
+        "model": ""
+    },
+    {
+        "article": "600220K",
+        "name": "Элемент нагревательный №6 230В",
+        "equipment": "DUKE",
+        "model": ""
+    },
+    {
+        "article": "1527722",
+        "name": "Бункеры для замороженной картофельной соломки",
+        "equipment": "FRANKE F3D3",
+        "model": ""
+    },
+    {
+        "article": "1525495",
+        "name": "Нижний пластмассовый каплесборный поддон",
+        "equipment": "FRANKE F3D3",
+        "model": ""
+    },
+    {
+        "article": "840243591",
+        "name": "ДВИГАТЕЛЬ НАСОСА:РЕЦИРКУЛЯЦИИ",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "840243624",
+        "name": "ДВИГАТЕЛЬ НАСОСА:КАРБОНИЗАЦИИ",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "840243711",
+        "name": "НАСОС:1304;ЛАТУНЬ;PROCON",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "840244370",
+        "name": "КЛАПАН:СОЛЕНОИДНЫЙ;INTELLIBLUE 3/4",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "840339043",
+        "name": "ДИФФУЗОР TRITON-350 220104050 CORNELIUS",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "149590834ALT",
+        "name": "КОМПРЕССОР ВОЗДУШ,DURR TECHNIK,149590834",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "741000401ALT",
+        "name": "КЛАПАН:ЭЛЕКТРИЧЕСКИЙ КОНТРОЛЬ;UFB1 диспенсер",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "741000403ALT",
+        "name": "КЛАПАН:МЕХАНИЧЕСКИЙ КОНТРОЛЬ;UFB1 диспенсер",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "440002581S001M033ALT / 440002581M033",
+        "name": "ПИТОН:440002581;10X9.5/12.7;С КАБЕЛЕМ;BK",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "440000771ALT / 440000771ALTO",
+        "name": "ПОМПА:СТАЛЬ;100Г/Ч9Т-150;PROCON;1604 чиллер",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "440000761ALT",
+        "name": "НАСОС:1304;ЛАТУНЬ;PROCON чилер",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "SC670099 22",
+        "name": "Компрессор на ледогенератор SCOTSMAN 606",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "2008939",
+        "name": "ПОМПА ВОДЯНАЯ 2008939 IYP0320 230V/60 HZ, MANITOWOC лед",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "11176",
+        "name": "КОМПРЕССОР,11176,IDY 1200A251,MANITOWOC",
+        "equipment": "пепси",
+        "model": ""
+    },
+    {
+        "article": "IC558300100",
+        "name": "МОТОР ПОМПЫ СИРОПОВ",
+        "equipment": "Карпиджиани",
+        "model": ""
+    },
+    {
+        "article": "33-2885-3000",
+        "name": "Крепление  верхнее левое панели управления",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33.2641.2000",
+        "name": "Крепление нижнее левое панели управления",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33.2658.5000",
+        "name": "Крепление нижнее правое панели управления",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33.2885.3000",
+        "name": "Крепление верхнее правое панели управления",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33.2872.5000",
+        "name": "Миксер шоколада",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33.2822.7499",
+        "name": "Группа безопастности (вода)",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33.1445.6000",
+        "name": "Коннектор флоумитера",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33.2911.8099",
+        "name": "Бункер зенра (правый)",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33.2911.7099",
+        "name": "Бункер шоколада (левый)",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33.2920.6000",
+        "name": "Портафильтр верхнего поршня",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33.2920.7000",
+        "name": "Камера варочного блока в сборе",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33.7006.0906",
+        "name": "Тройник-коннектор выход кофе",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33.7006.0905",
+        "name": "Коннектор варочного блока нижний",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33.2642.0000",
+        "name": "Переходник бункер-кофемолка",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33.2867.6400",
+        "name": "Вспениватель ИзиМилк",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33.2614.9000",
+        "name": "Дюза 1,5 мм Изи",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "33.7007.4486",
+        "name": "Фиксатор нижнего поршня",
+        "equipment": "WMF 5000",
+        "model": ""
+    },
+    {
+        "article": "541-1336S",
+        "name": "Плата главная интерфейсная двухэтажного PHU DHB-BK5C, DHB-BK7C",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "542-430S",
+        "name": "Элемент нагревательный нижний для DHB-BK5C (2 слота) 220В, 576Вт, 714*338мм (элемент 541-254)",
+        "equipment": "PRINCE CASTLE",
+        "model": ""
+    },
+    {
+        "article": "1527725",
+        "name": "Съемное днище морозильника (сбрасыватель)",
+        "equipment": "FRANKE F3D3",
+        "model": ""
+    },
+    {
+        "article": "295696",
+        "name": "Бункер",
+        "equipment": "RAM 200-Fx",
+        "model": ""
+    },
+    {
+        "article": "202366",
+        "name": "Барабан с малыми допусками",
+        "equipment": "RAM 200-Fx",
+        "model": ""
+    },
+    {
+        "article": "JW-WV3952-01",
+        "name": "Клапан для 3х секционной мойки (с переливом)",
+        "equipment": "3х секционная мойка",
+        "model": ""
+    },
+    {
+        "article": "JW-WV3959",
+        "name": "Клапан для 3х секционной мойки (без перелива)",
+        "equipment": "3х секционная мойка",
+        "model": ""
+    },
+    {
+        "article": "?",
+        "name": "Душирующее средство для 3х секционной мойки",
+        "equipment": "3х секционная мойка",
+        "model": ""
+    },
+    {
+        "article": "??",
+        "name": "Смеситель для 3х секционной мойки",
+        "equipment": "3х секционная мойка",
+        "model": ""
+    },
+    {
+        "article": "8072103",
+        "name": "Микровыключатель с рычагом",
+        "equipment": "FRYMASTER",
+        "model": "FQE4"
+    },
+    {
+        "article": "59002026",
+        "name": "Триак (SS реле) 40А",
+        "equipment": "Menumaster",
+        "model": ""
+    },
+    {
+        "article": "8100667",
+        "name": "Клапан обратный ATO, 1/2\"",
+        "equipment": "FRYMASTER",
+        "model": ""
+    },
+    {
+        "article": "W42025",
+        "name": "Нагревательный элемент для бойлера Wise",
+        "equipment": "Диспенсер горячей воды Wise",
+        "model": "WBTK-XL"
+    },
+    {
+        "article": "W32025",
+        "name": "Датчик уровня воды для бойлера Wise",
+        "equipment": "Диспенсер горячей воды Wise",
+        "model": "WBTK-XL"
+    },
+    {
+        "article": "W22025",
+        "name": "Датчик температуры для бойлера Wise",
+        "equipment": "Диспенсер горячей воды Wise",
+        "model": "WBTK-XL"
+    },
+    {
+        "article": "W122025",
+        "name": "Кольцевое уплотнение нагреват-го элемента для бойлера Wise",
+        "equipment": "Диспенсер горячей воды Wise",
+        "model": "WBTK-XL"
+    },
+    {
+        "article": "W252025",
+        "name": "Соленоидный клапан для бойлера Wise",
+        "equipment": "Диспенсер горячей воды Wise",
+        "model": "WBTK-XL"
+    },
+    {
+        "article": "W192025",
+        "name": "Твердотельное реле для бойлера Wise",
+        "equipment": "Диспенсер горячей воды Wise",
+        "model": "WBTK-XL"
+    },
+    {
+        "article": "NC19001",
+        "name": "Трансформатор 24В",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC22929",
+        "name": "Трансформатор 24В (отличен по креплениям от NC19001, установка по месту)",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "SRH1-1420R",
+        "name": "Реле твердотельное 20А",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC15329",
+        "name": "Реле твердотельное 50А",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC12725",
+        "name": "Диодный мост",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "X58607-SER",
+        "name": "Дверь сиропного кабинета для C602",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "021286SER1",
+        "name": "Редуктор привода битера",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "44641",
+        "name": "Скоба запорная помпы SOFT SERVE 8634HT",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "X55450",
+        "name": "Штырь запорный упрощенной помпы",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "54809",
+        "name": "Выключатель тумблер включения C602, C708",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "44731",
+        "name": "Шплинт фиксатор напорной трубки помпы",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "040172-102",
+        "name": "Мост выпрямительный 15А 1000V",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "X69068-SER",
+        "name": "Плата PCB UVC4 (контроллер) для C602 (с M1037066)",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "49993",
+        "name": "Термостат регулятор топпинговой ванны C602, 8664, 8634",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "066795-33",
+        "name": "Контактор магнитный компрессора битера  220В, 4х полюсный",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "066794-33H",
+        "name": "Контактор 4-полюсный с кнопкой RESET 2,5 - 4,0 А битера для мороженого",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "066794-33J",
+        "name": "Контактор 4-полюсный с кнопкой RESET 4,0 - 6,5 А битера",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "48230",
+        "name": "Датчик высогого давления под пайку 30 бар.  C602, C606",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "54834",
+        "name": "Трансформатор 16В 32ВА для C602, C708",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "59993",
+        "name": "Трансформатор 24В, 3.3А  С602, С606",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "081783-27",
+        "name": "Трансформатор 24V электромагнита клапана раздачи коктейля",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "7538",
+        "name": "Шкив редуктора коктейля 8634, 60, 62, C602, C606 и коктейля и 104",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "X54722",
+        "name": "Муфта привода вала битера (вязкости)  коктейля (зеленая)",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "12721",
+        "name": "Муфта привода вала битера мороженого C602, C606, C708, без винтов",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "А2435",
+        "name": "Выключатель автоматический 3Р/С25А, 6кА",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "036955-34S",
+        "name": "Двигатель с редуктором молочной помпы (мороженое) 8634, C706, C708, C602, C606",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "044723-27",
+        "name": "Двигатель  108RPM-SHK-HT",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "27822",
+        "name": "Шкив редуктора морож. 8634, 8656, 8657, PH71, PH84, C706, C708, C602, C606",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "41785",
+        "name": "Двигатель в сборе с гликолевой помпой 8634, PH90",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "47314",
+        "name": "Бачок для  гликоля",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "X46231",
+        "name": "Битер для мороженого 8664, 8634, С602, С606, C706, C708",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "X50958",
+        "name": "Битер C602, PH61, 8634 (коктейль)",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "NC20724",
+        "name": "Реле твердотельное 20А",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC18889",
+        "name": "Пускатель контактор магнитный 4-х полюсный",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "52916",
+        "name": "Помпа сиропа перистальтическая C602, C606",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "58725",
+        "name": "Двигатель с редуктором перистальтической помпы сиропов C602, C606",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "X35584SER2",
+        "name": "Двигатель спинера 8634; C602, C606, PH90, 482",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "047987-27",
+        "name": "Двигатель без редуктора агитатора C602, 8634, PH71, PH84, PH90",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "NC22776BK",
+        "name": "Отражатель тепловой верхний",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC19099",
+        "name": "Теплоотражатель верхний пластина дефлектор",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "X47395-SER",
+        "name": "Нагреватель гликоля для НТ",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "X53725-27",
+        "name": "Вентилятор основных конденсаторов C602/C606",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "055813-1",
+        "name": "Конденсатор возд. сторона коктейля C602, C716 - левый",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "055813-1",
+        "name": "Конденсатор возд. сторона коктейля C602, C716 - левый",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "081487-58",
+        "name": "Компрессор мороженого C602 AW618TT-170-A4 от S/N K6018906",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "052396-58",
+        "name": "Компрессор основной коктейля C602, C606",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "055813-2",
+        "name": "Конденсатор возд. сторона мороженого C602, C716 - правый",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "56673",
+        "name": "Танк сиропный для C602/C606 (с перистальтической помпой подачи сиропа)",
+        "equipment": "TAYLOR",
+        "model": ""
+    },
+    {
+        "article": "NC23634",
+        "name": "Подставка для бройлера JF94E в сборе",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC14897",
+        "name": "Bearing Plate",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC20503",
+        "name": "Bracket, Adjustable, Feeder Drive",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC10640",
+        "name": "Bracket, Bearing, Feeder Drive",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC20309",
+        "name": "Bracket, Reflector/Scraper",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC22538",
+        "name": "Cover with Danger Label, Electrical/Motor Enclosure",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC20504",
+        "name": "Cover, Feeder Drive Clutch",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC6300",
+        "name": "Cross Rod Support, 5/8\" x 26.75\"",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC22249",
+        "name": "DIVIDER, FRAME, ELEMENT/AIR, JF-E -WLDMT",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC22780",
+        "name": "Incendalyst Chimney Hood Jf",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC20508",
+        "name": "Nut Plate, Feeder Drive, 1/4-20",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC18092",
+        "name": "Relay Base, Din Mount, 8 Pin, 250 Volt, 8 Amp",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC20417",
+        "name": "Shield, Patty Warmer",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC20312",
+        "name": "Support, Bearing, Center",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC26443",
+        "name": "TRAY, GREASE DIVER., 1/6 X 6",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC15655",
+        "name": "Вал конвейера передний левый и правый JF94E",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC15480",
+        "name": "Выключатель главный",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC17906",
+        "name": "Держатель вала двигателя привода конвейера, без подшипника",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC20301L",
+        "name": "Держатель загрузчика левый",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC20301R",
+        "name": "Держатель загрузчика правый",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC16794",
+        "name": "Держатель пэна",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC16402",
+        "name": "Держатель соскребающего лезвия конвейера отделителя мяса левый",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC16403",
+        "name": "Держатель соскребающего лезвия конвейера отделителя мяса правый",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC13699",
+        "name": "Звездочка 35 зубьев, отверстие ¾ дюйма",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC13727-B",
+        "name": "Контроллер скорости  двигателя",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC19022",
+        "name": "Короб воздушный задний, 1 штуцер",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC18105",
+        "name": "ОТРАЖАТЕЛЬ ЭКРАНА",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC20468",
+        "name": "Передняя защитная крышка",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC4136-CE",
+        "name": "Разъем для контроллера скорости NC13727-B 8пин",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC22810",
+        "name": "РАМА С РЕГУЛЯТОРОМ ТЕМПЕРАТУРЫ ДВЕРИ-В СБОРЕ",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC16946",
+        "name": "Рамка держатель лотков",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC18093",
+        "name": "Реле электромагнитное 24в",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC22550",
+        "name": "Трубка воздушная металлическая турбина – гофра левая",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC22552",
+        "name": "Трубка воздушная металлическая турбина – гофра правая",
+        "equipment": "NIECO",
+        "model": ""
+    },
+    {
+        "article": "NC20936",
+        "name": "Трубка соединительная, пр-во Nieco Corporation (США)",
+        "equipment": "NIECO",
+        "model": "-"
+    }
+]

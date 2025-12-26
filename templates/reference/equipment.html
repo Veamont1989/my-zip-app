@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+
+{% block title %}Справочник оборудования{% endblock %}
+
+{% block content %}
+<h2>Справочник оборудования</h2>
+
+<div style="margin-bottom: 15px; display: flex; gap: 8px; flex-wrap: wrap;">
+    <a href="{{ url_for('add_equipment') }}" class="btn">➕ Добавить оборудование</a>
+    <a href="{{ url_for('import_equipment') }}" class="btn" style="background: #8E44AD;">📥 Импорт из Excel</a>
+    {% if equipment_list %}
+    <button type="button" class="btn" style="background: #e74c3c;" 
+            onclick="confirmClear()">
+        🧹 Очистить справочник
+    </button>
+    {% endif %}
+</div>
+
+{% if equipment_list %}
+<table>
+    <thead>
+        <tr>
+            <th>Артикул</th>
+            <th>Наименование</th>
+            <th>Оборудование</th>
+            <th>Модель</th>
+            <th>Действие</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for item in equipment_list %}
+        <tr>
+            <td>{{ item.article }}</td>
+            <td>{{ item.name }}</td>
+            <td>{{ item.equipment }}</td>
+            <td>{{ item.model }}</td>
+            <td>
+                <a href="{{ url_for('delete_equipment', article=item.article) }}" 
+                   class="btn" style="background: #e74c3c; padding: 4px 8px; font-size: 12px;"
+                   onclick="return confirm('Удалить из справочника?')">Удалить</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% else %}
+<p>Справочник пуст. Добавьте оборудование вручную или загрузите Excel-файл.</p>
+{% endif %}
+
+<script>
+    function confirmClear() {
+        if (confirm('Вы уверены, что хотите ОЧИСТИТЬ ВЕСЬ справочник оборудования? Это действие нельзя отменить!')) {
+            // Создаём форму и отправляем POST-запрос
+            const form = document.createElement('form');
+            form.method = 'POST';
+            form.action = '{{ url_for("clear_equipment") }}';
+            document.body.appendChild(form);
+            form.submit();
+        }
+    }
+</script>
+{% endblock %}

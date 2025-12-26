@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}Добавить оборудование{% endblock %}
+
+{% block content %}
+<h2>Добавить оборудование в справочник</h2>
+
+<form method="POST">
+    <div style="margin: 15px 0;">
+        <label><strong>Артикул:</strong></label><br>
+        <input type="text" name="article" required style="width: 300px; padding: 6px;">
+    </div>
+    <div style="margin: 15px 0;">
+        <label><strong>Наименование:</strong></label><br>
+        <input type="text" name="name" required style="width: 500px; padding: 6px;">
+    </div>
+    <div style="margin: 15px 0;">
+        <label><strong>Оборудование:</strong></label><br>
+        <input type="text" name="equipment" required style="width: 300px; padding: 6px;">
+    </div>
+    <div style="margin: 15px 0;">
+        <label><strong>Модель:</strong></label><br>
+        <input type="text" name="model" required style="width: 300px; padding: 6px;">
+    </div>
+    <button type="submit" class="btn">Сохранить</button>
+    <a href="{{ url_for('equipment_ref') }}" class="btn" style="background: #7f8c8d;">Отмена</a>
+</form>
+{% endblock %}

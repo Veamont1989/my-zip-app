@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}Импорт справочника оборудования{% endblock %}
+
+{% block content %}
+<h2>Импорт справочника оборудования из Excel</h2>
+
+<p>Формат файла:</p>
+<ul>
+    <li>Столбец A: Артикул</li>
+    <li>Столбец B: Наименование</li>
+    <li>Столбец C: Оборудование</li>
+    <li>Столбец D: Модель</li>
+    <li>Первая строка — **данные**, заголовок не нужен</li>
+</ul>
+
+<form method="POST" enctype="multipart/form-data">
+    <div style="margin: 15px 0;">
+        <label><strong>Выберите файл (.xlsx или .xls):</strong></label><br>
+        <input type="file" name="file" accept=".xlsx,.xls" required style="margin: 10px 0;">
+    </div>
+    <button type="submit" class="btn">Загрузить и обновить справочник</button>
+    <a href="{{ url_for('equipment_ref') }}" class="btn" style="background: #7f8c8d;">Отмена</a>
+</form>
+{% endblock %}

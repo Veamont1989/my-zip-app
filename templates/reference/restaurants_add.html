@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block title %}Добавить ресторан{% endblock %}
+
+{% block content %}
+<h2>Добавить ресторан</h2>
+
+<form method="POST">
+    <div style="margin: 15px 0;">
+        <label><strong>Наименование:</strong></label><br>
+        <input type="text" name="name" required style="width: 300px; padding: 6px;">
+    </div>
+    <div style="margin: 15px 0;">
+        <label><strong>Почта:</strong></label><br>
+        <input type="email" name="email" required style="width: 300px; padding: 6px;">
+    </div>
+    <div style="margin: 15px 0;">
+        <label><strong>Телефон:</strong></label><br>
+        <input type="text" name="phone" required style="width: 300px; padding: 6px;">
+    </div>
+    <div style="margin: 15px 0;">
+        <label><strong>Дивизион:</strong></label><br>
+        <input type="text" name="division" style="width: 300px; padding: 6px;">
+    </div>
+    <div style="margin: 15px 0;">
+        <label><strong>Инженер ТХ:</strong></label><br>
+        <input type="text" name="tx_engineer" style="width: 300px; padding: 6px;">
+    </div>
+<div style="margin: 15px 0;">
+    <label><strong>Почта инженера:</strong></label><br>
+    <input type="email" name="tx_engineer_email" style="width: 300px; padding: 6px;">
+</div>
+<div style="margin: 15px 0;">
+    <label><strong>Телефон инженера:</strong></label><br>
+    <input type="text" name="tx_engineer_phone" style="width: 300px; padding: 6px;">
+</div>
+    <button type="submit" class="btn">Сохранить</button>
+    <a href="{{ url_for('restaurants_ref') }}" class="btn" style="background: #7f8c8d;">Отмена</a>
+</form>
+{% endblock %}

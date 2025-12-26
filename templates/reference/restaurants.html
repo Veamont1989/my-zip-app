@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+
+{% block title %}Справочник ресторанов{% endblock %}
+
+{% block content %}
+<h2>Справочник ресторанов</h2>
+
+<div style="margin-bottom: 15px; display: flex; gap: 8px; flex-wrap: wrap;">
+    <a href="{{ url_for('add_restaurant') }}" class="btn">➕ Добавить ресторан</a>
+    <a href="{{ url_for('import_restaurants') }}" class="btn" style="background: #8E44AD;">📥 Импорт из Excel</a>
+</div>
+
+{% if restaurants_list %}
+<table>
+    <thead>
+        <tr>
+            <th>Наименование</th>
+            <th>Почта</th>
+            <th>Телефон</th>
+            <th>Дивизион</th>
+            <th>Инженер ТХ</th>
+            <th>Почта инженера</th>
+            <th>Телефон инженера</th>
+            <th>Действия</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for r in restaurants_list %}
+        <tr>
+            <td>{{ r.name }}</td>
+            <td>{{ r.email }}</td>
+            <td>{{ r.phone }}</td>
+            <td>{{ r.division or '' }}</td>
+            <td>{{ r.tx_engineer or '' }}</td>
+            <td>{{ r.tx_engineer_email or '' }}</td>
+            <td>{{ r.tx_engineer_phone or '' }}</td>
+            <td>
+                <a href="{{ url_for('edit_restaurant', name=r.name) }}" 
+                   class="btn" style="background: #f39c12; padding: 4px 8px; font-size: 12px; margin-right: 5px;">
+                    ✏️
+                </a>
+                <a href="{{ url_for('delete_restaurant', name=r.name) }}" 
+                   class="btn" style="background: #e74c3c; padding: 4px 8px; font-size: 12px;"
+                   onclick="return confirm('Удалить ресторан?')">
+                    🗑️
+                </a>
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% else %}
+<p>Справочник пуст. Добавьте первый ресторан.</p>
+{% endif %}
+{% endblock %}

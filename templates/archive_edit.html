@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+
+{% block title %}Редактировать операцию{% endblock %}
+
+{% block content %}
+<h2>Редактировать операцию</h2>
+
+<form method="POST">
+    <div style="margin: 15px 0;">
+        <strong>Действие:</strong> {{ record.action }}
+    </div>
+
+    <div style="margin: 15px 0;">
+        <label><strong>Артикул:</strong></label><br>
+        <input type="text" value="{{ record.article }}" disabled style="width: 150px; padding: 6px; background: #f0f0f0;">
+    </div>
+
+    <div style="margin: 15px 0;">
+        <label><strong>Оборудование:</strong></label><br>
+        <input type="text" value="{{ equipment.equipment if equipment else '' }}" disabled style="width: 250px; padding: 6px; background: #f0f0f0;">
+    </div>
+    <div style="margin: 15px 0;">
+        <label><strong>Наименование:</strong></label><br>
+        <input type="text" value="{{ equipment.name if equipment else '' }}" disabled style="width: 300px; padding: 6px; background: #f0f0f0;">
+    </div>
+
+    <div style="margin: 15px 0;">
+        <label><strong>Количество:</strong></label><br>
+        <input type="number" name="quantity" value="{{ record.quantity }}" min="1" required style="width: 120px; padding: 6px;">
+    </div>
+
+    <div style="margin: 15px 0;">
+        <label>
+            <input type="checkbox" name="is_used" {% if record.is_used %}checked{% endif %}>
+            <strong>Б/У</strong>
+        </label>
+    </div>
+
+    {% if record.action == 'перемещение' %}
+    <div style="margin: 15px 0;">
+        <label><strong>Номер заявки:</strong></label><br>
+        <input type="text" name="request_number" value="{{ record.request_number }}" style="width: 250px; padding: 6px;">
+    </div>
+
+    <div style="margin: 15px 0;">
+        <label><strong>Откуда:</strong></label><br>
+        <select name="from_location" style="width: 200px; padding: 6px;">
+            <option value="">-- Выберите --</option>
+            {% for r in restaurants %}
+            <option value="{{ r.name }}" {% if r.name == record.from_location %}selected{% endif %}>{{ r.name }}</option>
+            {% endfor %}
+        </select>
+    </div>
+
+    <div style="margin: 15px 0;">
+        <label><strong>Куда:</strong></label><br>
+        <select name="to_location" style="width: 200px; padding: 6px;">
+            <option value="">-- Выберите --</option>
+            {% for r in restaurants %}
+            <option value="{{ r.name }}" {% if r.name == record.to_location %}selected{% endif %}>{{ r.name }}</option>
+            {% endfor %}
+        </select>
+    </div>
+    {% endif %}
+
+    <div style="margin: 15px 0;">
+        <label><strong>Комментарий:</strong></label><br>
+        <input type="text" name="comment" value="{{ record.comment }}" style="width: 300px; padding: 6px;">
+    </div>
+
+    <button type="submit" class="btn">Сохранить изменения</button>
+    <a href="{{ url_for('archive_log') }}" class="btn" style="background: #7f8c8d;">Отмена</a>
+</form>
+{% endblock %}

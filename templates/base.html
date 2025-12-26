@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>{% block title %}Учёт ЗиП{% endblock %}</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background: #f9f9f9; 
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 12px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 { 
+            margin: 0; 
+            font-size: 20px; 
+        }
+        .btn {
+            display: inline-block;
+            padding: 8px 16px;
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            margin: 0 4px;
+            font-size: 14px;
+            line-height: 1.5;
+            min-height: 36px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+        .btn:hover { 
+            background: #2980b9; 
+        }
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #fff;
+            min-width: 180px;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+            z-index: 1;
+            border-radius: 4px;
+        }
+        .dropdown-content a {
+            color: #333;
+            padding: 10px 16px;
+            text-decoration: none;
+            display: block;
+            border-bottom: 1px solid #eee;
+            font-size: 14px;
+        }
+        .dropdown-content a:last-child { 
+            border-bottom: none; 
+        }
+        .dropdown-content a:hover { 
+            background-color: #f1f1f1; 
+        }
+        .dropdown:hover .dropdown-content { 
+            display: block; 
+        }
+        .container { 
+            padding: 20px; 
+        }
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            margin: 15px 0; 
+        }
+        th, td { 
+            padding: 10px; 
+            text-align: left; 
+            border-bottom: 1px solid #ddd; 
+        }
+        th { 
+            background-color: #ecf0f1; 
+        }
+        .btn-remove {
+            background: #e74c3c;
+            color: white;
+            border: none;
+            border-radius: 3px;
+            padding: 2px 6px;
+            cursor: pointer;
+            min-height: auto;
+            font-size: 14px;
+        }
+        .btn-remove:hover {
+            background: #c0392b;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Учёт запасных частей (ЗиП)</h1>
+        <div>
+            <a href="{{ url_for('index') }}" class="btn">Текущий сток</a>
+            
+            <div class="dropdown">
+                <a href="#" class="btn" style="cursor: pointer;">Справочник ▼</a>
+                <div class="dropdown-content">
+                    <a href="{{ url_for('equipment_ref') }}">Справочник оборудования</a>
+                    <a href="{{ url_for('restaurants_ref') }}">Справочник ресторанов</a>
+                </div>
+            </div>
+            
+            <div class="dropdown">
+                <a href="#" class="btn" style="cursor: pointer;">Операции ▼</a>
+                <div class="dropdown-content">
+                    <a href="{{ url_for('incoming') }}">Оформить поступление ЗиП</a>
+                    <a href="{{ url_for('move') }}">Оформить перемещение ЗиП</a>
+                    <a href="{{ url_for('archive_log') }}">Архив операций</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="container">
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>

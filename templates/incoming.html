@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+
+{% block title %}Оформить поступление ЗиП{% endblock %}
+
+{% block content %}
+<h2>Оформить поступление запасных частей</h2>
+
+{% if not selected_lines %}
+<p>Корзина пуста. Вернитесь на <a href="{{ url_for('index') }}">Текущий сток</a> и добавьте позиции.</p>
+{% else %}
+<form method="POST" id="incomingForm">
+    <p><strong>Выбрано {{ selected_lines|length }} позиций:</strong></p>
+    <table style="width: 100%; border-collapse: collapse; margin: 15px 0;">
+        <thead>
+            <tr>
+                <th>Артикул</th>
+                <th>Наименование</th>
+                <th>Оборудование</th>
+                <th>Количество</th>
+                <th>Состояние</th>
+                <th>Комментарий</th>
+                <th>Удалить</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for line in selected_lines %}
+            <tr>
+                <td>{{ line.article }}</td>
+                <td>{{ line.name }}</td>
+                <td>{{ line.equipment }}</td>
+                <td>
+                    <input type="number" name="quantity_{{ line.line_id }}" 
+                           value="{{ draft.get(line.line_id, {}).get('quantity', 1) }}" 
+                           min="1" required style="width: 60px; padding: 4px;"
+                           onchange="saveDraft('{{ line.line_id }}')">
+                </td>
+                <td>
+                    <label style="font-size: 12px;">
+                        <input type="checkbox" name="is_used_{{ line.line_id }}" 
+                               {% if draft.get(line.line_id, {}).get('is_used') %}checked{% endif %}
+                               onchange="saveDraft('{{ line.line_id }}')">
+                        Б/У
+                    </label>
+                </td>
+                <td><input type="text" name="comment_{{ line.line_id }}" 
+                           value="{{ draft.get(line.line_id, {}).get('comment', '') }}" 
+                           style="width: 200px; padding: 4px;" onchange="saveDraft('{{ line.line_id }}')"></td>
+                <td>
+                    <button type="button" class="btn-remove" 
+                            onclick="removeLine('{{ line.line_id }}', 'incoming')">
+                        ✕
+                    </button>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <button type="submit" class="btn">Оформить поступление</button>
+    <a href="{{ url_for('index') }}" class="btn" style="background: #7f8c8d;">Отмена</a>
+</form>
+
+<script>
+    function saveDraft(lineId) {
+        const data = {};
+        data[lineId] = {
+            quantity: document.querySelector(`input[name='quantity_${lineId}']`).value,
+            is_used: document.querySelector(`input[name='is_used_${lineId}']`).checked,
+            comment: document.querySelector(`input[name='comment_${lineId}']`).value
+        };
+
+        fetch('/api/save_draft', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ type: 'incoming', data })
+        });
+    }
+
+    function removeLine(lineId, type) {
+        if (!confirm('Удалить эту строку?')) return;
+
+        fetch('/api/remove_line', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ line_id: lineId, type: type })
+        })
+        .then(() => {
+            location.reload();
+        });
+    }
+</script>
+{% endif %}
+{% endblock %}

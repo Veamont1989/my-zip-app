@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block title %}Редактировать ресторан{% endblock %}
+
+{% block content %}
+<h2>Редактировать ресторан</h2>
+
+<form method="POST">
+    <div style="margin: 15px 0;">
+        <label><strong>Наименование:</strong></label><br>
+        <input type="text" name="name" value="{{ restaurant.name }}" required style="width: 300px; padding: 6px;">
+    </div>
+    <div style="margin: 15px 0;">
+        <label><strong>Почта:</strong></label><br>
+        <input type="email" name="email" value="{{ restaurant.email }}" required style="width: 300px; padding: 6px;">
+    </div>
+    <div style="margin: 15px 0;">
+        <label><strong>Телефон:</strong></label><br>
+        <input type="text" name="phone" value="{{ restaurant.phone }}" required style="width: 300px; padding: 6px;">
+    </div>
+    <div style="margin: 15px 0;">
+        <label><strong>Дивизион:</strong></label><br>
+        <input type="text" name="division" value="{{ restaurant.division or '' }}" style="width: 300px; padding: 6px;">
+    </div>
+    <div style="margin: 15px 0;">
+        <label><strong>Инженер ТХ:</strong></label><br>
+        <input type="text" name="tx_engineer" value="{{ restaurant.tx_engineer or '' }}" style="width: 300px; padding: 6px;">
+    </div>
+<div style="margin: 15px 0;">
+    <label><strong>Почта инженера:</strong></label><br>
+    <input type="email" name="tx_engineer_email" value="{{ restaurant.tx_engineer_email or '' }}" style="width: 300px; padding: 6px;">
+</div>
+<div style="margin: 15px 0;">
+    <label><strong>Телефон инженера:</strong></label><br>
+    <input type="text" name="tx_engineer_phone" value="{{ restaurant.tx_engineer_phone or '' }}" style="width: 300px; padding: 6px;">
+</div>
+    <button type="submit" class="btn">Сохранить изменения</button>
+    <a href="{{ url_for('restaurants_ref') }}" class="btn" style="background: #7f8c8d;">Отмена</a>
+</form>
+{% endblock %}
